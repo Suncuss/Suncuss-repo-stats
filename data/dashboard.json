@@ -13,7 +13,7 @@
 "auto_update": 14,
 "estimated": 255,
 "high": 267,
-"low": 224,
+"low": 230,
 "method": "pulls of the most-pulled of the two newest add-on versions out at least 7 days (at least the HA analytics opt-in total)",
 "opt_in_rate": 0.17,
 "pulls_base": 255,
@@ -1271,6 +1271,19 @@
 },
 "self_hosted": 56,
 "total": 311
+},
+{
+"date": "2026-12-08",
+"ha": 255,
+"not_updating": 0,
+"on_release": {
+"staging": 26,
+"v0.8.11": 3,
+"v0.8.12": 15,
+"v0.8.13": 12
+},
+"self_hosted": 56,
+"total": 311
 }
 ],
 "self_hosted": {
@@ -1294,18 +1307,18 @@
 },
 "total": {
 "high": 379,
-"low": 280,
+"low": 286,
 "mid": 311
 }
 },
-"generated": "2026-12-07T04:31:56+00:00",
+"generated": "2026-12-08T08:31:06+00:00",
 "ghcr": {
 "automated": {
 "arch": {
-"amd64": 820,
-"arm64": 2654
+"amd64": 828,
+"arm64": 2670
 },
-"pulls": 3473,
+"pulls": 3497,
 "share": 0.76,
 "since": "2026-04-09"
 },
@@ -2645,12 +2658,21 @@
 "date": "2026-12-07",
 "pulls": {},
 "since": "2026-12-06"
+},
+{
+"automated": {
+"amd64": 8,
+"arm64": 16
+},
+"date": "2026-12-08",
+"pulls": {},
+"since": "2026-12-07"
 }
 ],
 "lifetime": {
-"birdnet-pipy-backend": 32276,
-"birdnet-pipy-frontend": 15769,
-"birdnet-pipy-icecast": 15404
+"birdnet-pipy-backend": 32475,
+"birdnet-pipy-frontend": 15856,
+"birdnet-pipy-icecast": 15491
 },
 "releases": [
 {
@@ -3210,8 +3232,8 @@
 "batches": 1,
 "created": "2026-11-20T02:51:11",
 "current": true,
-"days_live": 17.9,
-"index": 40,
+"days_live": 18.9,
+"index": 43,
 "mixed": false,
 "other_images": {
 "birdnet-pipy-backend": 23,
@@ -3324,7 +3346,8 @@
 "2026-12-04",
 "2026-12-05",
 "2026-12-06",
-"2026-12-07"
+"2026-12-07",
+"2026-12-08"
 ],
 "staging": [
 {
@@ -3854,14 +3877,14 @@
 "amd64": 5,
 "arm64": 21
 },
-"attest": 211,
-"automated": 293,
+"attest": 227,
+"automated": 317,
 "branches": [
 "main",
 "staging"
 ],
 "created": "2026-11-20T02:51:04",
-"index": 644,
+"index": 688,
 "pulls": 26
 }
 ],
@@ -3878,14 +3901,14 @@
 "amd64": 7,
 "arm64": 16
 },
-"index": 40
+"index": 43
 },
 "staging": {
 "arch": {
-"amd64": 322,
-"arm64": 662
+"amd64": 346,
+"arm64": 710
 },
-"index": 1037
+"index": 1113
 }
 },
 "birdnet-pipy-frontend": {
@@ -3900,14 +3923,14 @@
 "amd64": 7,
 "arm64": 12
 },
-"index": 36
+"index": 39
 },
 "staging": {
 "arch": {
-"amd64": 102,
-"arm64": 217
+"amd64": 110,
+"arm64": 233
 },
-"index": 640
+"index": 684
 }
 },
 "birdnet-pipy-icecast": {
@@ -3922,14 +3945,14 @@
 "amd64": 7,
 "arm64": 12
 },
-"index": 36
+"index": 39
 },
 "staging": {
 "arch": {
-"amd64": 110,
-"arm64": 234
+"amd64": 118,
+"arm64": 250
 },
-"index": 640
+"index": 684
 }
 }
 }
@@ -6450,6 +6473,20 @@
 "date": "2026-12-05",
 "views": 13,
 "views_unique": 5
+},
+{
+"clones": 7,
+"clones_unique": 6,
+"date": "2026-12-06",
+"views": 6,
+"views_unique": 6
+},
+{
+"clones": 2,
+"clones_unique": 2,
+"date": "2026-12-07",
+"views": 2,
+"views_unique": 2
 }
 ],
 "monthly": [
@@ -6531,11 +6568,11 @@
 "views_unique": 133
 },
 {
-"clones": 14,
-"clones_unique": 10,
+"clones": 23,
+"clones_unique": 18,
 "month": "2026-12",
-"views": 29,
-"views_unique": 17
+"views": 37,
+"views_unique": 25
 }
 ]
 }
@@ -6851,10 +6888,10 @@
 "total": 255
 },
 "0.8.13": {
-"aarch64": 62,
-"age_days": 16,
-"amd64": 162,
-"total": 224
+"aarch64": 64,
+"age_days": 17,
+"amd64": 166,
+"total": 230
 },
 "0.8.2": {
 "aarch64": 21,
@@ -8174,11 +8211,21 @@
 "0.8.12": 4,
 "0.8.13": 38
 }
+},
+{
+"auto_update": 14,
+"date": "2026-12-08",
+"total": 44,
+"versions": {
+"0.8.11": 2,
+"0.8.12": 4,
+"0.8.13": 38
+}
 }
 ],
 "latest": {
 "auto_update": 14,
-"date": "2026-12-07",
+"date": "2026-12-08",
 "total": 44,
 "versions": {
 "0.8.11": 2,
@@ -8188,9 +8235,9 @@
 },
 "reference": {
 "db21ed7f_battybirdnet-pi": 11,
-"db21ed7f_birdnet-go": 328,
+"db21ed7f_birdnet-go": 330,
 "db21ed7f_birdnet-pi": 50
 }
 },
-"today": "2026-12-07"
+"today": "2026-12-08"
 }
