@@ -9,1383 +9,1801 @@
 },
 "errors": {},
 "estimate": {
+"adoption": {
+"share": 0.8409090909090909,
+"trials": [
+{
+"actual": 43,
+"date": "2026-11-19",
+"predicted": 39,
+"raw": 36,
+"version": "0.8.12"
+},
+{
+"actual": 44,
+"date": "2026-12-06",
+"predicted": 42,
+"raw": 37,
+"version": "0.8.13"
+}
+]
+},
 "ha": {
-"auto_update": 14,
+"auto_update": 15,
 "estimated": 255,
 "high": 267,
-"low": 250,
+"low": 252,
 "method": "pulls of the most-pulled of the two newest add-on versions out at least 7 days (at least the HA analytics opt-in total)",
 "opt_in_rate": 0.18,
 "pulls_base": 255,
 "reporting": 46,
 "versions": {
 "0.8.11": 2,
-"0.8.12": 3,
-"0.8.13": 41
+"0.8.12": 2,
+"0.8.13": 42
 }
 },
 "history": [
 {
 "date": "2026-08-25",
 "ha": 125,
+"high": 243,
+"low": 91,
 "not_updating": 0,
 "on_release": {
-"staging": 22,
-"v0.8.8": 15
+"staging": 24,
+"v0.8.7": 4,
+"v0.8.8": 20
 },
-"self_hosted": 37,
-"total": 162
+"self_hosted": 48,
+"total": 173
 },
 {
 "date": "2026-08-27",
 "ha": 125,
+"high": 245,
+"low": 91,
 "not_updating": 0,
 "on_release": {
-"staging": 22,
-"v0.8.8": 16
+"staging": 24,
+"v0.8.7": 4,
+"v0.8.8": 21
 },
-"self_hosted": 38,
-"total": 163
+"self_hosted": 49,
+"total": 174
 },
 {
 "date": "2026-08-28",
 "ha": 125,
+"high": 247,
+"low": 91,
 "not_updating": 0,
 "on_release": {
-"staging": 23,
-"v0.8.8": 17
+"staging": 24,
+"v0.8.7": 4,
+"v0.8.8": 22
 },
-"self_hosted": 40,
-"total": 165
+"self_hosted": 50,
+"total": 175
 },
 {
 "date": "2026-08-29",
 "ha": 125,
+"high": 252,
+"low": 165,
 "not_updating": 0,
 "on_release": {
-"staging": 23,
-"v0.8.8": 17
+"staging": 24,
+"v0.8.7": 4,
+"v0.8.8": 22
 },
-"self_hosted": 40,
-"total": 165
+"self_hosted": 50,
+"total": 175
 },
 {
 "date": "2026-08-30",
 "ha": 125,
+"high": 252,
+"low": 167,
 "not_updating": 0,
 "on_release": {
-"staging": 22,
-"v0.8.8": 17
+"staging": 24,
+"v0.8.7": 4,
+"v0.8.8": 22
 },
-"self_hosted": 39,
-"total": 164
+"self_hosted": 50,
+"total": 175
 },
 {
 "date": "2026-08-31",
 "ha": 125,
+"high": 254,
+"low": 167,
 "not_updating": 0,
 "on_release": {
-"staging": 22,
-"v0.8.8": 17
+"staging": 24,
+"v0.8.7": 4,
+"v0.8.8": 23
 },
-"self_hosted": 39,
-"total": 164
+"self_hosted": 51,
+"total": 176
 },
 {
 "date": "2026-09-01",
 "ha": 125,
+"high": 254,
+"low": 169,
 "not_updating": 0,
 "on_release": {
-"staging": 22,
-"v0.8.8": 17
+"staging": 24,
+"v0.8.7": 4,
+"v0.8.8": 23
 },
-"self_hosted": 39,
-"total": 164
+"self_hosted": 51,
+"total": 176
 },
 {
 "date": "2026-09-02",
 "ha": 131,
+"high": 267,
+"low": 172,
 "not_updating": 0,
 "on_release": {
-"staging": 22,
-"v0.8.8": 19
+"staging": 25,
+"v0.8.7": 4,
+"v0.8.8": 25
 },
-"self_hosted": 41,
-"total": 172
+"self_hosted": 54,
+"total": 185
 },
 {
 "date": "2026-09-03",
 "ha": 133,
+"high": 272,
+"low": 173,
 "not_updating": 0,
 "on_release": {
-"staging": 22,
-"v0.8.8": 21
+"staging": 25,
+"v0.8.7": 4,
+"v0.8.8": 26
 },
-"self_hosted": 43,
-"total": 176
+"self_hosted": 55,
+"total": 188
 },
 {
 "date": "2026-09-04",
 "ha": 133,
+"high": 272,
+"low": 173,
 "not_updating": 0,
 "on_release": {
-"staging": 22,
-"v0.8.8": 21
+"staging": 25,
+"v0.8.7": 4,
+"v0.8.8": 26
 },
-"self_hosted": 43,
-"total": 176
+"self_hosted": 55,
+"total": 188
 },
 {
 "date": "2026-09-05",
 "ha": 135,
+"high": 278,
+"low": 176,
 "not_updating": 0,
 "on_release": {
-"staging": 22,
-"v0.8.8": 23
+"staging": 25,
+"v0.8.7": 3,
+"v0.8.8": 29
 },
-"self_hosted": 45,
-"total": 180
+"self_hosted": 57,
+"total": 192
 },
 {
 "date": "2026-09-06",
 "ha": 139,
+"high": 283,
+"low": 177,
 "not_updating": 0,
 "on_release": {
-"staging": 22,
-"v0.8.8": 23
+"staging": 25,
+"v0.8.7": 3,
+"v0.8.8": 29
 },
-"self_hosted": 45,
-"total": 184
+"self_hosted": 57,
+"total": 196
 },
 {
 "date": "2026-09-07",
 "ha": 141,
+"high": 284,
+"low": 177,
 "not_updating": 0,
 "on_release": {
-"staging": 22,
-"v0.8.8": 23
+"staging": 25,
+"v0.8.7": 2,
+"v0.8.8": 30
 },
-"self_hosted": 45,
-"total": 186
+"self_hosted": 57,
+"total": 198
 },
 {
 "date": "2026-09-08",
 "ha": 143,
+"high": 280,
+"low": 177,
 "not_updating": 0,
 "on_release": {
-"staging": 21,
-"v0.8.8": 24
+"staging": 25,
+"v0.8.7": 2,
+"v0.8.8": 30
 },
-"self_hosted": 45,
-"total": 188
+"self_hosted": 57,
+"total": 200
 },
 {
 "date": "2026-09-09",
 "ha": 147,
+"high": 285,
+"low": 177,
 "not_updating": 0,
 "on_release": {
-"staging": 21,
-"v0.8.8": 24
+"staging": 25,
+"v0.8.7": 2,
+"v0.8.8": 30
 },
-"self_hosted": 45,
-"total": 192
+"self_hosted": 57,
+"total": 204
 },
 {
 "date": "2026-09-10",
 "ha": 147,
+"high": 279,
+"low": 177,
 "not_updating": 0,
 "on_release": {
-"staging": 21,
-"v0.8.8": 23
+"staging": 25,
+"v0.8.7": 2,
+"v0.8.8": 30
 },
-"self_hosted": 44,
-"total": 191
+"self_hosted": 57,
+"total": 204
 },
 {
 "date": "2026-09-11",
 "ha": 147,
+"high": 279,
+"low": 177,
 "not_updating": 0,
 "on_release": {
-"staging": 21,
-"v0.8.8": 24
+"staging": 25,
+"v0.8.7": 2,
+"v0.8.8": 30
 },
-"self_hosted": 45,
-"total": 192
+"self_hosted": 57,
+"total": 204
 },
 {
 "date": "2026-09-12",
 "ha": 147,
+"high": 279,
+"low": 177,
 "not_updating": 0,
 "on_release": {
-"staging": 22,
-"v0.8.8": 23
+"staging": 25,
+"v0.8.7": 2,
+"v0.8.8": 30
 },
-"self_hosted": 45,
-"total": 192
+"self_hosted": 57,
+"total": 204
 },
 {
 "date": "2026-09-13",
 "ha": 151,
+"high": 284,
+"low": 177,
 "not_updating": 0,
 "on_release": {
-"staging": 21,
-"v0.8.8": 23
+"staging": 25,
+"v0.8.7": 2,
+"v0.8.8": 30
 },
-"self_hosted": 44,
-"total": 195
+"self_hosted": 57,
+"total": 208
 },
 {
 "date": "2026-09-14",
 "ha": 151,
+"high": 278,
+"low": 177,
 "not_updating": 0,
 "on_release": {
-"staging": 22,
-"v0.8.8": 23
+"staging": 25,
+"v0.8.7": 2,
+"v0.8.8": 30
 },
-"self_hosted": 45,
-"total": 196
+"self_hosted": 57,
+"total": 208
 },
 {
 "date": "2026-09-15",
 "ha": 151,
+"high": 278,
+"low": 177,
 "not_updating": 0,
 "on_release": {
-"staging": 22,
-"v0.8.8": 23
+"staging": 25,
+"v0.8.7": 2,
+"v0.8.8": 30
 },
-"self_hosted": 45,
-"total": 196
+"self_hosted": 57,
+"total": 208
 },
 {
 "date": "2026-09-16",
 "ha": 151,
+"high": 278,
+"low": 177,
 "not_updating": 0,
 "on_release": {
-"staging": 22,
-"v0.8.8": 23
+"staging": 25,
+"v0.8.7": 2,
+"v0.8.8": 30
 },
-"self_hosted": 45,
-"total": 196
+"self_hosted": 57,
+"total": 208
 },
 {
 "date": "2026-09-17",
 "ha": 153,
+"high": 280,
+"low": 178,
 "not_updating": 0,
 "on_release": {
-"staging": 21,
-"v0.8.8": 23
+"staging": 25,
+"v0.8.7": 2,
+"v0.8.8": 30
 },
-"self_hosted": 44,
-"total": 197
+"self_hosted": 57,
+"total": 210
 },
 {
 "date": "2026-09-18",
 "ha": 155,
+"high": 282,
+"low": 178,
 "not_updating": 0,
 "on_release": {
-"staging": 21,
-"v0.8.8": 23
+"staging": 25,
+"v0.8.7": 2,
+"v0.8.8": 30
 },
-"self_hosted": 44,
-"total": 199
+"self_hosted": 57,
+"total": 212
 },
 {
 "date": "2026-09-19",
 "ha": 155,
+"high": 282,
+"low": 178,
 "not_updating": 0,
 "on_release": {
-"staging": 21,
-"v0.8.8": 23
+"staging": 25,
+"v0.8.7": 2,
+"v0.8.8": 30
 },
-"self_hosted": 44,
-"total": 199
+"self_hosted": 57,
+"total": 212
 },
 {
 "date": "2026-09-20",
 "ha": 155,
+"high": 284,
+"low": 178,
 "not_updating": 0,
 "on_release": {
-"staging": 22,
-"v0.8.8": 23
+"staging": 26,
+"v0.8.7": 2,
+"v0.8.8": 30
 },
-"self_hosted": 45,
-"total": 200
+"self_hosted": 58,
+"total": 213
 },
 {
 "date": "2026-09-21",
 "ha": 155,
+"high": 284,
+"low": 178,
 "not_updating": 0,
 "on_release": {
-"staging": 21,
+"staging": 26,
 "v0.8.10": 1,
-"v0.8.8": 20,
-"v0.8.9": 2
+"v0.8.7": 1,
+"v0.8.8": 24,
+"v0.8.9": 6
 },
-"self_hosted": 44,
-"total": 199
+"self_hosted": 58,
+"total": 213
 },
 {
 "date": "2026-09-22",
 "ha": 155,
+"high": 284,
+"low": 178,
 "not_updating": 0,
 "on_release": {
-"staging": 23,
+"staging": 26,
 "v0.8.10": 4,
-"v0.8.8": 16,
-"v0.8.9": 4
+"v0.8.7": 1,
+"v0.8.8": 21,
+"v0.8.9": 6
 },
-"self_hosted": 47,
-"total": 202
+"self_hosted": 58,
+"total": 213
 },
 {
 "date": "2026-09-23",
 "ha": 155,
+"high": 284,
+"low": 178,
 "not_updating": 0,
 "on_release": {
-"staging": 21,
-"v0.8.10": 6,
-"v0.8.8": 14,
-"v0.8.9": 3
+"staging": 26,
+"v0.8.10": 7,
+"v0.8.7": 1,
+"v0.8.8": 18,
+"v0.8.9": 6
 },
-"self_hosted": 44,
-"total": 199
+"self_hosted": 58,
+"total": 213
 },
 {
 "date": "2026-09-24",
 "ha": 157,
+"high": 287,
+"low": 178,
 "not_updating": 0,
 "on_release": {
-"staging": 22,
-"v0.8.10": 7,
-"v0.8.8": 13,
-"v0.8.9": 3
+"staging": 26,
+"v0.8.10": 8,
+"v0.8.7": 1,
+"v0.8.8": 17,
+"v0.8.9": 6
 },
-"self_hosted": 45,
-"total": 202
+"self_hosted": 58,
+"total": 215
 },
 {
 "date": "2026-09-25",
 "ha": 159,
+"high": 289,
+"low": 178,
 "not_updating": 0,
 "on_release": {
-"staging": 22,
-"v0.8.10": 8,
-"v0.8.8": 12,
-"v0.8.9": 3
+"staging": 26,
+"v0.8.10": 9,
+"v0.8.7": 1,
+"v0.8.8": 16,
+"v0.8.9": 6
 },
-"self_hosted": 45,
-"total": 204
+"self_hosted": 58,
+"total": 217
 },
 {
 "date": "2026-09-26",
 "ha": 159,
+"high": 291,
+"low": 178,
 "not_updating": 0,
 "on_release": {
-"staging": 20,
-"v0.8.10": 9,
-"v0.8.8": 12,
-"v0.8.9": 3
+"staging": 27,
+"v0.8.10": 10,
+"v0.8.7": 1,
+"v0.8.8": 16,
+"v0.8.9": 5
 },
-"self_hosted": 44,
-"total": 203
+"self_hosted": 59,
+"total": 218
 },
 {
 "date": "2026-09-27",
 "ha": 159,
+"high": 291,
+"low": 178,
 "not_updating": 0,
 "on_release": {
-"staging": 22,
-"v0.8.10": 10,
-"v0.8.8": 11,
-"v0.8.9": 3
+"staging": 27,
+"v0.8.10": 12,
+"v0.8.7": 1,
+"v0.8.8": 14,
+"v0.8.9": 5
 },
-"self_hosted": 46,
-"total": 205
+"self_hosted": 59,
+"total": 218
 },
 {
 "date": "2026-09-28",
 "ha": 159,
+"high": 291,
+"low": 178,
 "not_updating": 0,
 "on_release": {
-"staging": 22,
-"v0.8.10": 11,
-"v0.8.8": 10,
-"v0.8.9": 2
+"staging": 27,
+"v0.8.10": 14,
+"v0.8.7": 1,
+"v0.8.8": 12,
+"v0.8.9": 5
 },
-"self_hosted": 45,
-"total": 204
+"self_hosted": 59,
+"total": 218
 },
 {
 "date": "2026-09-29",
 "ha": 159,
+"high": 291,
+"low": 178,
 "not_updating": 0,
 "on_release": {
-"staging": 23,
-"v0.8.10": 12,
-"v0.8.8": 9,
-"v0.8.9": 2
+"staging": 27,
+"v0.8.10": 15,
+"v0.8.7": 1,
+"v0.8.8": 12,
+"v0.8.9": 4
 },
-"self_hosted": 46,
-"total": 205
+"self_hosted": 59,
+"total": 218
 },
 {
 "date": "2026-09-30",
 "ha": 159,
+"high": 291,
+"low": 178,
 "not_updating": 0,
 "on_release": {
-"staging": 22,
-"v0.8.10": 12,
-"v0.8.8": 9,
-"v0.8.9": 2
+"staging": 27,
+"v0.8.10": 15,
+"v0.8.7": 1,
+"v0.8.8": 12,
+"v0.8.9": 4
 },
-"self_hosted": 45,
-"total": 204
+"self_hosted": 59,
+"total": 218
 },
 {
 "date": "2026-10-01",
 "ha": 159,
+"high": 291,
+"low": 164,
 "not_updating": 0,
 "on_release": {
-"staging": 20,
-"v0.8.10": 11,
+"staging": 27,
+"v0.8.10": 15,
 "v0.8.11": 3,
-"v0.8.8": 7,
-"v0.8.9": 2
+"v0.8.7": 1,
+"v0.8.8": 10,
+"v0.8.9": 3
 },
-"self_hosted": 43,
-"total": 202
+"self_hosted": 59,
+"total": 218
 },
 {
 "date": "2026-10-02",
 "ha": 159,
+"high": 291,
+"low": 164,
 "not_updating": 0,
 "on_release": {
-"staging": 21,
-"v0.8.10": 10,
-"v0.8.11": 6,
-"v0.8.8": 6,
-"v0.8.9": 1
+"staging": 27,
+"v0.8.10": 11,
+"v0.8.11": 8,
+"v0.8.7": 1,
+"v0.8.8": 9,
+"v0.8.9": 3
 },
-"self_hosted": 44,
-"total": 203
+"self_hosted": 59,
+"total": 218
 },
 {
 "date": "2026-10-03",
 "ha": 159,
+"high": 291,
+"low": 170,
 "not_updating": 0,
 "on_release": {
-"staging": 21,
-"v0.8.10": 7,
-"v0.8.11": 10,
-"v0.8.8": 5,
-"v0.8.9": 1
+"staging": 27,
+"v0.8.10": 10,
+"v0.8.11": 12,
+"v0.8.7": 1,
+"v0.8.8": 7,
+"v0.8.9": 2
 },
-"self_hosted": 44,
-"total": 203
+"self_hosted": 59,
+"total": 218
 },
 {
 "date": "2026-10-04",
 "ha": 159,
+"high": 290,
+"low": 170,
 "not_updating": 0,
 "on_release": {
-"staging": 21,
-"v0.8.10": 7,
-"v0.8.11": 10,
-"v0.8.8": 5,
-"v0.8.9": 1
+"staging": 27,
+"v0.8.10": 10,
+"v0.8.11": 12,
+"v0.8.7": 1,
+"v0.8.8": 7,
+"v0.8.9": 2
 },
-"self_hosted": 44,
-"total": 203
+"self_hosted": 59,
+"total": 218
 },
 {
 "date": "2026-10-05",
 "ha": 159,
+"high": 291,
+"low": 170,
 "not_updating": 0,
 "on_release": {
-"staging": 21,
-"v0.8.10": 6,
-"v0.8.11": 12,
-"v0.8.8": 4,
-"v0.8.9": 1
+"staging": 27,
+"v0.8.10": 9,
+"v0.8.11": 14,
+"v0.8.7": 1,
+"v0.8.8": 6,
+"v0.8.9": 2
 },
-"self_hosted": 44,
-"total": 203
+"self_hosted": 59,
+"total": 218
 },
 {
 "date": "2026-10-06",
 "ha": 159,
+"high": 291,
+"low": 170,
 "not_updating": 0,
 "on_release": {
-"staging": 21,
-"v0.8.10": 5,
-"v0.8.11": 14,
-"v0.8.8": 3,
-"v0.8.9": 1
+"staging": 27,
+"v0.8.10": 8,
+"v0.8.11": 16,
+"v0.8.7": 1,
+"v0.8.8": 5,
+"v0.8.9": 2
 },
-"self_hosted": 44,
-"total": 203
+"self_hosted": 59,
+"total": 218
 },
 {
 "date": "2026-10-07",
 "ha": 159,
+"high": 291,
+"low": 170,
 "not_updating": 0,
 "on_release": {
-"staging": 21,
-"v0.8.10": 5,
-"v0.8.11": 14,
-"v0.8.8": 3,
-"v0.8.9": 1
+"staging": 27,
+"v0.8.10": 8,
+"v0.8.11": 16,
+"v0.8.7": 1,
+"v0.8.8": 5,
+"v0.8.9": 2
 },
-"self_hosted": 44,
-"total": 203
+"self_hosted": 59,
+"total": 218
 },
 {
 "date": "2026-10-08",
 "ha": 159,
+"high": 291,
+"low": 170,
 "not_updating": 0,
 "on_release": {
-"staging": 21,
-"v0.8.10": 5,
-"v0.8.11": 14,
-"v0.8.8": 3,
-"v0.8.9": 1
+"staging": 27,
+"v0.8.10": 8,
+"v0.8.11": 16,
+"v0.8.7": 1,
+"v0.8.8": 5,
+"v0.8.9": 2
 },
-"self_hosted": 44,
-"total": 203
+"self_hosted": 59,
+"total": 218
 },
 {
 "date": "2026-10-09",
 "ha": 159,
+"high": 291,
+"low": 170,
 "not_updating": 0,
 "on_release": {
-"staging": 20,
-"v0.8.10": 4,
-"v0.8.11": 16,
-"v0.8.8": 2,
-"v0.8.9": 1
+"staging": 27,
+"v0.8.10": 7,
+"v0.8.11": 18,
+"v0.8.7": 1,
+"v0.8.8": 4,
+"v0.8.9": 2
 },
-"self_hosted": 43,
-"total": 202
+"self_hosted": 59,
+"total": 218
 },
 {
 "date": "2026-10-10",
 "ha": 130,
+"high": 265,
+"low": 170,
 "not_updating": 0,
 "on_release": {
-"staging": 20,
-"v0.8.10": 4,
-"v0.8.11": 17,
-"v0.8.8": 2
+"staging": 27,
+"v0.8.10": 6,
+"v0.8.11": 19,
+"v0.8.7": 1,
+"v0.8.8": 4,
+"v0.8.9": 2
 },
-"self_hosted": 43,
-"total": 173
+"self_hosted": 59,
+"total": 189
 },
 {
 "date": "2026-10-11",
 "ha": 136,
+"high": 265,
+"low": 170,
 "not_updating": 0,
 "on_release": {
-"staging": 20,
-"v0.8.10": 4,
-"v0.8.11": 17,
-"v0.8.8": 2
+"staging": 27,
+"v0.8.10": 6,
+"v0.8.11": 19,
+"v0.8.7": 1,
+"v0.8.8": 4,
+"v0.8.9": 2
 },
-"self_hosted": 43,
-"total": 179
+"self_hosted": 59,
+"total": 195
 },
 {
 "date": "2026-10-12",
 "ha": 138,
+"high": 267,
+"low": 170,
 "not_updating": 0,
 "on_release": {
-"staging": 20,
-"v0.8.10": 3,
-"v0.8.11": 18,
-"v0.8.8": 2
+"staging": 27,
+"v0.8.10": 6,
+"v0.8.11": 19,
+"v0.8.7": 1,
+"v0.8.8": 4,
+"v0.8.9": 2
 },
-"self_hosted": 43,
-"total": 181
+"self_hosted": 59,
+"total": 197
 },
 {
 "date": "2026-10-13",
 "ha": 140,
+"high": 269,
+"low": 170,
 "not_updating": 0,
 "on_release": {
-"staging": 20,
-"v0.8.10": 2,
-"v0.8.11": 20,
-"v0.8.8": 1
+"staging": 27,
+"v0.8.10": 5,
+"v0.8.11": 22,
+"v0.8.8": 4,
+"v0.8.9": 1
 },
-"self_hosted": 43,
-"total": 183
+"self_hosted": 59,
+"total": 199
 },
 {
 "date": "2026-10-14",
 "ha": 150,
+"high": 280,
+"low": 170,
 "not_updating": 0,
 "on_release": {
-"staging": 21,
-"v0.8.10": 1,
-"v0.8.11": 21,
-"v0.8.8": 1
+"staging": 27,
+"v0.8.10": 5,
+"v0.8.11": 22,
+"v0.8.8": 4,
+"v0.8.9": 1
 },
-"self_hosted": 44,
-"total": 194
+"self_hosted": 59,
+"total": 209
 },
 {
 "date": "2026-10-15",
 "ha": 152,
+"high": 281,
+"low": 170,
 "not_updating": 0,
 "on_release": {
-"staging": 21,
-"v0.8.10": 1,
+"staging": 27,
+"v0.8.10": 5,
 "v0.8.11": 21,
-"v0.8.8": 1
+"v0.8.7": 1,
+"v0.8.8": 4,
+"v0.8.9": 1
 },
-"self_hosted": 44,
-"total": 196
+"self_hosted": 59,
+"total": 211
 },
 {
 "date": "2026-10-16",
 "ha": 152,
+"high": 275,
+"low": 170,
 "not_updating": 0,
 "on_release": {
-"staging": 21,
-"v0.8.10": 1,
-"v0.8.11": 21,
-"v0.8.8": 1
+"staging": 27,
+"v0.8.10": 5,
+"v0.8.11": 22,
+"v0.8.8": 4,
+"v0.8.9": 1
 },
-"self_hosted": 44,
-"total": 196
+"self_hosted": 59,
+"total": 211
 },
 {
 "date": "2026-10-17",
 "ha": 152,
+"high": 275,
+"low": 170,
 "not_updating": 0,
 "on_release": {
-"staging": 21,
-"v0.8.10": 1,
+"staging": 27,
+"v0.8.10": 5,
 "v0.8.11": 21,
-"v0.8.8": 1
+"v0.8.7": 1,
+"v0.8.8": 4,
+"v0.8.9": 1
 },
-"self_hosted": 44,
-"total": 196
+"self_hosted": 59,
+"total": 211
 },
 {
 "date": "2026-10-18",
 "ha": 152,
+"high": 276,
+"low": 170,
 "not_updating": 0,
 "on_release": {
-"staging": 21,
-"v0.8.11": 22
+"staging": 27,
+"v0.8.10": 5,
+"v0.8.11": 22,
+"v0.8.7": 1,
+"v0.8.8": 3,
+"v0.8.9": 1
 },
-"self_hosted": 43,
-"total": 195
+"self_hosted": 59,
+"total": 211
 },
 {
 "date": "2026-10-19",
 "ha": 152,
+"high": 276,
+"low": 170,
 "not_updating": 0,
 "on_release": {
-"staging": 21,
-"v0.8.11": 22
+"staging": 27,
+"v0.8.10": 5,
+"v0.8.11": 22,
+"v0.8.7": 1,
+"v0.8.8": 3,
+"v0.8.9": 1
 },
-"self_hosted": 43,
-"total": 195
+"self_hosted": 59,
+"total": 211
 },
 {
 "date": "2026-10-20",
 "ha": 158,
+"high": 282,
+"low": 170,
 "not_updating": 0,
 "on_release": {
-"staging": 21,
-"v0.8.11": 22
+"staging": 27,
+"v0.8.10": 5,
+"v0.8.11": 23,
+"v0.8.8": 3,
+"v0.8.9": 1
 },
-"self_hosted": 43,
-"total": 201
+"self_hosted": 59,
+"total": 217
 },
 {
 "date": "2026-10-21",
 "ha": 162,
+"high": 286,
+"low": 170,
 "not_updating": 0,
 "on_release": {
-"staging": 21,
-"v0.8.11": 23
+"staging": 27,
+"v0.8.10": 4,
+"v0.8.11": 23,
+"v0.8.7": 1,
+"v0.8.8": 3,
+"v0.8.9": 1
 },
-"self_hosted": 44,
-"total": 206
+"self_hosted": 59,
+"total": 221
 },
 {
 "date": "2026-10-22",
 "ha": 166,
+"high": 290,
+"low": 170,
 "not_updating": 0,
 "on_release": {
-"staging": 21,
-"v0.8.11": 23
+"staging": 27,
+"v0.8.10": 4,
+"v0.8.11": 23,
+"v0.8.7": 1,
+"v0.8.8": 3,
+"v0.8.9": 1
 },
-"self_hosted": 44,
-"total": 210
+"self_hosted": 59,
+"total": 225
 },
 {
 "date": "2026-10-23",
 "ha": 168,
+"high": 292,
+"low": 170,
 "not_updating": 0,
 "on_release": {
-"staging": 21,
-"v0.8.11": 23
+"staging": 27,
+"v0.8.10": 4,
+"v0.8.11": 24,
+"v0.8.8": 3,
+"v0.8.9": 1
 },
-"self_hosted": 44,
-"total": 212
+"self_hosted": 59,
+"total": 227
 },
 {
 "date": "2026-10-24",
 "ha": 170,
+"high": 294,
+"low": 170,
 "not_updating": 0,
 "on_release": {
-"staging": 21,
-"v0.8.11": 23
+"staging": 27,
+"v0.8.10": 4,
+"v0.8.11": 23,
+"v0.8.7": 1,
+"v0.8.8": 3,
+"v0.8.9": 1
 },
-"self_hosted": 44,
-"total": 214
+"self_hosted": 59,
+"total": 229
 },
 {
 "date": "2026-10-25",
 "ha": 172,
+"high": 296,
+"low": 170,
 "not_updating": 0,
 "on_release": {
-"staging": 21,
-"v0.8.11": 23
+"staging": 27,
+"v0.8.10": 4,
+"v0.8.11": 24,
+"v0.8.8": 3,
+"v0.8.9": 1
 },
-"self_hosted": 44,
-"total": 216
+"self_hosted": 59,
+"total": 231
 },
 {
 "date": "2026-10-26",
 "ha": 179,
+"high": 306,
+"low": 170,
 "not_updating": 0,
 "on_release": {
-"staging": 21,
-"v0.8.11": 24
+"staging": 27,
+"v0.8.10": 4,
+"v0.8.11": 25,
+"v0.8.8": 3,
+"v0.8.9": 1
 },
-"self_hosted": 45,
-"total": 224
+"self_hosted": 60,
+"total": 239
 },
 {
 "date": "2026-10-27",
 "ha": 181,
+"high": 308,
+"low": 171,
 "not_updating": 0,
 "on_release": {
-"staging": 21,
-"v0.8.11": 24
+"staging": 27,
+"v0.8.10": 4,
+"v0.8.11": 25,
+"v0.8.8": 3,
+"v0.8.9": 1
 },
-"self_hosted": 45,
-"total": 226
+"self_hosted": 60,
+"total": 241
 },
 {
 "date": "2026-10-28",
 "ha": 231,
+"high": 360,
+"low": 171,
 "not_updating": 0,
 "on_release": {
-"staging": 21,
-"v0.8.11": 24
+"staging": 27,
+"v0.8.10": 4,
+"v0.8.11": 25,
+"v0.8.8": 3,
+"v0.8.9": 1
 },
-"self_hosted": 45,
-"total": 276
+"self_hosted": 60,
+"total": 291
 },
 {
 "date": "2026-10-29",
 "ha": 231,
+"high": 358,
+"low": 171,
 "not_updating": 0,
 "on_release": {
-"staging": 21,
-"v0.8.11": 24
+"staging": 27,
+"v0.8.10": 4,
+"v0.8.11": 25,
+"v0.8.8": 3,
+"v0.8.9": 1
 },
-"self_hosted": 45,
-"total": 276
+"self_hosted": 60,
+"total": 291
 },
 {
 "date": "2026-10-30",
 "ha": 231,
+"high": 359,
+"low": 171,
 "not_updating": 0,
 "on_release": {
-"staging": 21,
-"v0.8.11": 25
+"staging": 27,
+"v0.8.10": 4,
+"v0.8.11": 26,
+"v0.8.8": 3,
+"v0.8.9": 1
 },
-"self_hosted": 46,
-"total": 277
+"self_hosted": 61,
+"total": 292
 },
 {
 "date": "2026-10-31",
 "ha": 246,
+"high": 378,
+"low": 171,
 "not_updating": 0,
 "on_release": {
-"staging": 21,
-"v0.8.11": 27
+"staging": 27,
+"v0.8.10": 4,
+"v0.8.11": 28,
+"v0.8.8": 3,
+"v0.8.9": 1
 },
-"self_hosted": 48,
-"total": 294
+"self_hosted": 63,
+"total": 309
 },
 {
 "date": "2026-11-01",
 "ha": 249,
+"high": 381,
+"low": 171,
 "not_updating": 0,
 "on_release": {
-"staging": 21,
-"v0.8.11": 27
+"staging": 27,
+"v0.8.10": 4,
+"v0.8.11": 28,
+"v0.8.8": 3,
+"v0.8.9": 1
 },
-"self_hosted": 48,
-"total": 297
+"self_hosted": 63,
+"total": 312
 },
 {
 "date": "2026-11-02",
 "ha": 249,
+"high": 381,
+"low": 171,
 "not_updating": 0,
 "on_release": {
-"staging": 20,
-"v0.8.11": 28
+"staging": 27,
+"v0.8.10": 4,
+"v0.8.11": 28,
+"v0.8.8": 3,
+"v0.8.9": 1
 },
-"self_hosted": 48,
-"total": 297
+"self_hosted": 63,
+"total": 312
 },
 {
 "date": "2026-11-03",
 "ha": 252,
+"high": 384,
+"low": 172,
 "not_updating": 0,
 "on_release": {
-"staging": 21,
-"v0.8.11": 30
+"staging": 27,
+"v0.8.10": 3,
+"v0.8.11": 30,
+"v0.8.8": 2,
+"v0.8.9": 1
 },
-"self_hosted": 51,
-"total": 303
+"self_hosted": 63,
+"total": 315
 },
 {
 "date": "2026-11-04",
 "ha": 254,
+"high": 386,
+"low": 172,
 "not_updating": 0,
 "on_release": {
-"staging": 21,
-"v0.8.11": 25,
-"v0.8.12": 5
+"staging": 27,
+"v0.8.10": 2,
+"v0.8.11": 23,
+"v0.8.12": 8,
+"v0.8.8": 2,
+"v0.8.9": 1
 },
-"self_hosted": 51,
-"total": 305
+"self_hosted": 63,
+"total": 317
 },
 {
 "date": "2026-11-05",
 "ha": 256,
+"high": 388,
+"low": 172,
 "not_updating": 0,
 "on_release": {
-"staging": 22,
+"staging": 27,
+"v0.8.10": 2,
 "v0.8.11": 22,
-"v0.8.12": 8
+"v0.8.12": 10,
+"v0.8.8": 2
 },
-"self_hosted": 52,
-"total": 308
+"self_hosted": 63,
+"total": 319
 },
 {
 "date": "2026-11-06",
 "ha": 256,
+"high": 388,
+"low": 172,
 "not_updating": 0,
 "on_release": {
-"staging": 22,
+"staging": 27,
+"v0.8.10": 2,
 "v0.8.11": 21,
-"v0.8.12": 9
+"v0.8.12": 11,
+"v0.8.8": 2
 },
-"self_hosted": 52,
-"total": 308
+"self_hosted": 63,
+"total": 319
 },
 {
 "date": "2026-11-07",
 "ha": 256,
+"high": 382,
+"low": 172,
 "not_updating": 0,
 "on_release": {
-"staging": 22,
+"staging": 27,
+"v0.8.10": 2,
 "v0.8.11": 21,
-"v0.8.12": 9
+"v0.8.12": 11,
+"v0.8.8": 2
 },
-"self_hosted": 52,
-"total": 308
+"self_hosted": 63,
+"total": 319
 },
 {
 "date": "2026-11-08",
 "ha": 256,
+"high": 382,
+"low": 172,
 "not_updating": 0,
 "on_release": {
-"staging": 22,
+"staging": 27,
+"v0.8.10": 2,
 "v0.8.11": 21,
-"v0.8.12": 9
+"v0.8.12": 11,
+"v0.8.8": 2
 },
-"self_hosted": 52,
-"total": 308
+"self_hosted": 63,
+"total": 319
 },
 {
 "date": "2026-11-09",
 "ha": 256,
+"high": 382,
+"low": 172,
 "not_updating": 0,
 "on_release": {
-"staging": 22,
+"staging": 27,
+"v0.8.10": 2,
 "v0.8.11": 19,
-"v0.8.12": 11
+"v0.8.12": 13,
+"v0.8.8": 2
 },
-"self_hosted": 52,
-"total": 308
+"self_hosted": 63,
+"total": 319
 },
 {
 "date": "2026-11-10",
 "ha": 256,
+"high": 382,
+"low": 244,
 "not_updating": 0,
 "on_release": {
-"staging": 23,
-"v0.8.11": 18,
-"v0.8.12": 12
+"staging": 27,
+"v0.8.10": 2,
+"v0.8.11": 19,
+"v0.8.12": 13,
+"v0.8.8": 2
 },
-"self_hosted": 53,
-"total": 309
+"self_hosted": 63,
+"total": 319
 },
 {
 "date": "2026-11-11",
 "ha": 256,
+"high": 382,
+"low": 248,
 "not_updating": 0,
 "on_release": {
-"staging": 23,
-"v0.8.11": 18,
-"v0.8.12": 12
+"staging": 27,
+"v0.8.10": 2,
+"v0.8.11": 19,
+"v0.8.12": 13,
+"v0.8.8": 2
 },
-"self_hosted": 53,
-"total": 309
+"self_hosted": 63,
+"total": 319
 },
 {
 "date": "2026-11-12",
 "ha": 256,
+"high": 382,
+"low": 250,
 "not_updating": 0,
 "on_release": {
-"staging": 23,
-"v0.8.11": 15,
-"v0.8.12": 15
+"staging": 27,
+"v0.8.10": 2,
+"v0.8.11": 16,
+"v0.8.12": 16,
+"v0.8.8": 2
 },
-"self_hosted": 53,
-"total": 309
+"self_hosted": 63,
+"total": 319
 },
 {
 "date": "2026-11-13",
 "ha": 256,
+"high": 382,
+"low": 262,
 "not_updating": 0,
 "on_release": {
-"staging": 21,
-"v0.8.11": 11,
-"v0.8.12": 19
+"staging": 27,
+"v0.8.10": 2,
+"v0.8.11": 12,
+"v0.8.12": 20,
+"v0.8.8": 2
 },
-"self_hosted": 51,
-"total": 307
+"self_hosted": 63,
+"total": 319
 },
 {
 "date": "2026-11-14",
 "ha": 258,
+"high": 384,
+"low": 270,
 "not_updating": 0,
 "on_release": {
-"staging": 22,
-"v0.8.11": 9,
-"v0.8.12": 22
+"staging": 27,
+"v0.8.10": 2,
+"v0.8.11": 11,
+"v0.8.12": 22,
+"v0.8.8": 1
 },
-"self_hosted": 53,
-"total": 311
+"self_hosted": 63,
+"total": 321
 },
 {
 "date": "2026-11-15",
 "ha": 258,
+"high": 384,
+"low": 272,
 "not_updating": 0,
 "on_release": {
-"staging": 22,
-"v0.8.11": 9,
-"v0.8.12": 22
+"staging": 27,
+"v0.8.10": 2,
+"v0.8.11": 11,
+"v0.8.12": 22,
+"v0.8.8": 1
 },
-"self_hosted": 53,
-"total": 311
+"self_hosted": 63,
+"total": 321
 },
 {
 "date": "2026-11-17",
 "ha": 258,
+"high": 384,
+"low": 283,
 "not_updating": 0,
 "on_release": {
-"staging": 22,
-"v0.8.11": 9,
-"v0.8.12": 22
+"staging": 27,
+"v0.8.10": 2,
+"v0.8.11": 11,
+"v0.8.12": 22,
+"v0.8.8": 1
 },
-"self_hosted": 53,
-"total": 311
+"self_hosted": 63,
+"total": 321
 },
 {
 "date": "2026-11-18",
 "ha": 258,
+"high": 384,
+"low": 283,
 "not_updating": 0,
 "on_release": {
-"staging": 23,
-"v0.8.11": 7,
-"v0.8.12": 23
+"staging": 27,
+"v0.8.10": 2,
+"v0.8.11": 11,
+"v0.8.12": 22,
+"v0.8.8": 1
 },
-"self_hosted": 53,
-"total": 311
+"self_hosted": 63,
+"total": 321
 },
 {
 "date": "2026-11-19",
 "ha": 258,
+"high": 384,
+"low": 287,
 "not_updating": 0,
 "on_release": {
-"staging": 22,
-"v0.8.11": 5,
-"v0.8.12": 25
+"staging": 27,
+"v0.8.10": 2,
+"v0.8.11": 11,
+"v0.8.12": 22,
+"v0.8.8": 1
 },
-"self_hosted": 52,
-"total": 310
+"self_hosted": 63,
+"total": 321
 },
 {
 "date": "2026-11-20",
 "ha": 258,
+"high": 384,
+"low": 295,
 "not_updating": 0,
 "on_release": {
-"staging": 22,
-"v0.8.11": 5,
-"v0.8.12": 24,
-"v0.8.13": 1
+"staging": 27,
+"v0.8.10": 2,
+"v0.8.11": 11,
+"v0.8.12": 21,
+"v0.8.13": 1,
+"v0.8.8": 1
 },
-"self_hosted": 52,
-"total": 310
+"self_hosted": 63,
+"total": 321
 },
 {
 "date": "2026-11-21",
 "ha": 258,
+"high": 384,
+"low": 302,
 "not_updating": 0,
 "on_release": {
-"staging": 22,
-"v0.8.11": 4,
-"v0.8.12": 20,
-"v0.8.13": 6
+"staging": 27,
+"v0.8.10": 1,
+"v0.8.11": 10,
+"v0.8.12": 18,
+"v0.8.13": 6,
+"v0.8.8": 1
 },
-"self_hosted": 52,
-"total": 310
+"self_hosted": 63,
+"total": 321
 },
 {
 "date": "2026-11-22",
 "ha": 258,
+"high": 384,
+"low": 303,
 "not_updating": 0,
 "on_release": {
-"staging": 20,
-"v0.8.11": 4,
-"v0.8.12": 18,
-"v0.8.13": 8
+"staging": 27,
+"v0.8.10": 1,
+"v0.8.11": 8,
+"v0.8.12": 17,
+"v0.8.13": 10
 },
-"self_hosted": 50,
-"total": 308
+"self_hosted": 63,
+"total": 321
 },
 {
 "date": "2026-11-23",
 "ha": 258,
+"high": 384,
+"low": 303,
 "not_updating": 0,
 "on_release": {
-"staging": 20,
-"v0.8.11": 4,
-"v0.8.12": 18,
-"v0.8.13": 8
+"staging": 27,
+"v0.8.10": 1,
+"v0.8.11": 8,
+"v0.8.12": 17,
+"v0.8.13": 10
 },
-"self_hosted": 50,
-"total": 308
+"self_hosted": 63,
+"total": 321
 },
 {
 "date": "2026-11-24",
 "ha": 258,
+"high": 384,
+"low": 303,
 "not_updating": 0,
 "on_release": {
-"staging": 22,
-"v0.8.11": 4,
-"v0.8.12": 17,
-"v0.8.13": 10
+"staging": 27,
+"v0.8.10": 1,
+"v0.8.11": 8,
+"v0.8.12": 16,
+"v0.8.13": 11
 },
-"self_hosted": 53,
-"total": 311
+"self_hosted": 63,
+"total": 321
 },
 {
 "date": "2026-11-25",
 "ha": 258,
+"high": 384,
+"low": 303,
 "not_updating": 0,
 "on_release": {
-"staging": 22,
-"v0.8.11": 4,
-"v0.8.12": 17,
-"v0.8.13": 10
+"staging": 27,
+"v0.8.10": 1,
+"v0.8.11": 8,
+"v0.8.12": 16,
+"v0.8.13": 11
 },
-"self_hosted": 53,
-"total": 311
+"self_hosted": 63,
+"total": 321
 },
 {
 "date": "2026-11-26",
 "ha": 258,
+"high": 384,
+"low": 305,
 "not_updating": 0,
 "on_release": {
-"staging": 22,
-"v0.8.11": 4,
-"v0.8.12": 17,
-"v0.8.13": 10
+"staging": 27,
+"v0.8.10": 1,
+"v0.8.11": 8,
+"v0.8.12": 16,
+"v0.8.13": 11
 },
-"self_hosted": 53,
-"total": 311
+"self_hosted": 63,
+"total": 321
 },
 {
 "date": "2026-11-27",
 "ha": 258,
+"high": 384,
+"low": 305,
 "not_updating": 0,
 "on_release": {
-"staging": 22,
-"v0.8.11": 4,
-"v0.8.12": 17,
-"v0.8.13": 10
+"staging": 27,
+"v0.8.10": 1,
+"v0.8.11": 8,
+"v0.8.12": 16,
+"v0.8.13": 11
 },
-"self_hosted": 53,
-"total": 311
+"self_hosted": 63,
+"total": 321
 },
 {
 "date": "2026-11-28",
 "ha": 253,
+"high": 411,
+"low": 242,
 "not_updating": 0,
 "on_release": {
-"staging": 23,
-"v0.8.11": 4,
-"v0.8.12": 17,
-"v0.8.13": 10
+"staging": 27,
+"v0.8.10": 1,
+"v0.8.11": 8,
+"v0.8.12": 15,
+"v0.8.13": 12
 },
-"self_hosted": 54,
-"total": 307
+"self_hosted": 63,
+"total": 316
 },
 {
 "date": "2026-11-29",
 "ha": 253,
+"high": 404,
+"low": 244,
 "not_updating": 0,
 "on_release": {
-"staging": 23,
-"v0.8.11": 4,
-"v0.8.12": 17,
-"v0.8.13": 10
+"staging": 27,
+"v0.8.10": 1,
+"v0.8.11": 8,
+"v0.8.12": 15,
+"v0.8.13": 12
 },
-"self_hosted": 54,
-"total": 307
+"self_hosted": 63,
+"total": 316
 },
 {
 "date": "2026-11-30",
 "ha": 253,
+"high": 404,
+"low": 248,
 "not_updating": 0,
 "on_release": {
-"staging": 24,
-"v0.8.11": 3,
-"v0.8.12": 16,
-"v0.8.13": 11
+"staging": 27,
+"v0.8.10": 1,
+"v0.8.11": 7,
+"v0.8.12": 14,
+"v0.8.13": 14
 },
-"self_hosted": 54,
-"total": 307
+"self_hosted": 63,
+"total": 316
 },
 {
 "date": "2026-12-01",
 "ha": 253,
+"high": 404,
+"low": 256,
 "not_updating": 0,
 "on_release": {
-"staging": 25,
-"v0.8.11": 3,
-"v0.8.12": 15,
-"v0.8.13": 12
+"staging": 27,
+"v0.8.10": 1,
+"v0.8.11": 6,
+"v0.8.12": 13,
+"v0.8.13": 16
 },
-"self_hosted": 55,
-"total": 308
+"self_hosted": 63,
+"total": 316
 },
 {
 "date": "2026-12-02",
 "ha": 253,
+"high": 404,
+"low": 260,
 "not_updating": 0,
 "on_release": {
-"staging": 25,
-"v0.8.11": 3,
-"v0.8.12": 15,
-"v0.8.13": 12
+"staging": 27,
+"v0.8.10": 1,
+"v0.8.11": 6,
+"v0.8.12": 13,
+"v0.8.13": 16
 },
-"self_hosted": 55,
-"total": 308
+"self_hosted": 63,
+"total": 316
 },
 {
 "date": "2026-12-03",
 "ha": 253,
+"high": 391,
+"low": 264,
 "not_updating": 0,
 "on_release": {
-"staging": 25,
-"v0.8.11": 3,
-"v0.8.12": 15,
-"v0.8.13": 12
+"staging": 27,
+"v0.8.10": 1,
+"v0.8.11": 6,
+"v0.8.12": 13,
+"v0.8.13": 16
 },
-"self_hosted": 55,
-"total": 308
+"self_hosted": 63,
+"total": 316
 },
 {
 "date": "2026-12-04",
 "ha": 253,
+"high": 391,
+"low": 264,
 "not_updating": 0,
 "on_release": {
-"staging": 25,
-"v0.8.11": 3,
-"v0.8.12": 15,
-"v0.8.13": 12
+"staging": 27,
+"v0.8.10": 1,
+"v0.8.11": 6,
+"v0.8.12": 13,
+"v0.8.13": 16
 },
-"self_hosted": 55,
-"total": 308
+"self_hosted": 63,
+"total": 316
 },
 {
 "date": "2026-12-05",
 "ha": 253,
+"high": 391,
+"low": 266,
 "not_updating": 0,
 "on_release": {
-"staging": 25,
-"v0.8.11": 3,
-"v0.8.12": 15,
-"v0.8.13": 12
+"staging": 27,
+"v0.8.10": 1,
+"v0.8.11": 6,
+"v0.8.12": 13,
+"v0.8.13": 16
 },
-"self_hosted": 55,
-"total": 308
+"self_hosted": 63,
+"total": 316
 },
 {
 "date": "2026-12-06",
 "ha": 255,
+"high": 393,
+"low": 276,
 "not_updating": 0,
 "on_release": {
-"staging": 26,
-"v0.8.11": 3,
-"v0.8.12": 15,
-"v0.8.13": 12
+"staging": 27,
+"v0.8.10": 1,
+"v0.8.11": 6,
+"v0.8.12": 13,
+"v0.8.13": 16
 },
-"self_hosted": 56,
-"total": 311
+"self_hosted": 63,
+"total": 318
 },
 {
 "date": "2026-12-07",
 "ha": 255,
+"high": 393,
+"low": 276,
 "not_updating": 0,
 "on_release": {
-"staging": 26,
-"v0.8.11": 3,
-"v0.8.12": 15,
-"v0.8.13": 12
+"staging": 27,
+"v0.8.10": 1,
+"v0.8.11": 6,
+"v0.8.12": 13,
+"v0.8.13": 16
 },
-"self_hosted": 56,
-"total": 311
+"self_hosted": 63,
+"total": 318
 },
 {
 "date": "2026-12-08",
 "ha": 255,
+"high": 393,
+"low": 282,
 "not_updating": 0,
 "on_release": {
-"staging": 26,
-"v0.8.11": 3,
-"v0.8.12": 15,
-"v0.8.13": 12
+"staging": 27,
+"v0.8.10": 1,
+"v0.8.11": 6,
+"v0.8.12": 13,
+"v0.8.13": 16
 },
-"self_hosted": 56,
-"total": 311
+"self_hosted": 63,
+"total": 318
 },
 {
 "date": "2026-12-09",
 "ha": 255,
+"high": 393,
+"low": 282,
 "not_updating": 0,
 "on_release": {
-"staging": 26,
-"v0.8.11": 3,
-"v0.8.12": 15,
-"v0.8.13": 12
+"staging": 27,
+"v0.8.10": 1,
+"v0.8.11": 6,
+"v0.8.12": 13,
+"v0.8.13": 16
 },
-"self_hosted": 56,
-"total": 311
+"self_hosted": 63,
+"total": 318
 },
 {
 "date": "2026-12-10",
 "ha": 255,
+"high": 393,
+"low": 288,
 "not_updating": 0,
 "on_release": {
-"staging": 26,
-"v0.8.11": 3,
-"v0.8.12": 15,
-"v0.8.13": 12
+"staging": 27,
+"v0.8.10": 1,
+"v0.8.11": 6,
+"v0.8.12": 13,
+"v0.8.13": 16
 },
-"self_hosted": 56,
-"total": 311
+"self_hosted": 63,
+"total": 318
 },
 {
 "date": "2026-12-11",
 "ha": 255,
+"high": 393,
+"low": 288,
 "not_updating": 0,
 "on_release": {
-"staging": 26,
-"v0.8.11": 3,
-"v0.8.12": 15,
-"v0.8.13": 12
+"staging": 27,
+"v0.8.10": 1,
+"v0.8.11": 6,
+"v0.8.12": 12,
+"v0.8.13": 17
 },
-"self_hosted": 56,
-"total": 311
+"self_hosted": 63,
+"total": 318
 },
 {
 "date": "2026-12-12",
 "ha": 255,
+"high": 393,
+"low": 302,
 "not_updating": 0,
 "on_release": {
-"staging": 28,
-"v0.8.11": 3,
-"v0.8.12": 14,
-"v0.8.13": 14
+"staging": 27,
+"v0.8.10": 1,
+"v0.8.11": 5,
+"v0.8.12": 11,
+"v0.8.13": 19
 },
-"self_hosted": 59,
-"total": 314
+"self_hosted": 63,
+"total": 318
 },
 {
 "date": "2026-12-13",
 "ha": 255,
+"high": 393,
+"low": 304,
 "not_updating": 0,
 "on_release": {
-"staging": 28,
-"v0.8.11": 3,
-"v0.8.12": 14,
-"v0.8.13": 14
+"staging": 27,
+"v0.8.11": 5,
+"v0.8.12": 11,
+"v0.8.13": 20
 },
-"self_hosted": 59,
-"total": 314
+"self_hosted": 63,
+"total": 318
 }
 ],
 "self_hosted": {
-"active": 59,
+"active": 63,
 "active_window_days": 90,
 "channels": {
-"main": 31,
-"staging": 28
+"main": 36,
+"staging": 27
 },
-"high": 118,
-"method": "cohort model per build and channel on station-image platform pulls, automated pulls removed",
+"high": 126,
+"low": 52,
+"method": "cohort model per architecture, build and channel on station-image platform pulls, automated pulls removed",
 "min_update_share": 0.5,
 "not_updating": 0,
 "on_release": {
-"staging": 28,
-"v0.8.11": 3,
-"v0.8.12": 14,
-"v0.8.13": 14
+"staging": 27,
+"v0.8.11": 5,
+"v0.8.12": 11,
+"v0.8.13": 20
 },
 "own_stations_excluded": 1
 },
 "total": {
-"high": 385,
-"low": 309,
-"mid": 314
+"high": 393,
+"low": 304,
+"mid": 318
 }
 },
-"generated": "2026-12-13T10:14:02+00:00",
+"generated": "2026-12-13T15:52:13+00:00",
 "ghcr": {
 "automated": {
 "arch": {
-"amd64": 856,
-"arm64": 2727
+"amd64": 858,
+"arm64": 2732
 },
-"pulls": 3582,
+"pulls": 3590,
 "share": 0.76,
 "since": "2026-04-09"
+},
+"checks": {
+"main": {
+"frontend": 23,
+"icecast": 23
+},
+"staging": {
+"frontend": 431,
+"icecast": 456
+}
 },
 "daily": [
 {
@@ -1445,10 +1863,14 @@
 {
 "automated": {
 "amd64": 3,
-"arm64": 7
+"arm64": 6
 },
 "date": "2026-08-31",
-"pulls": {},
+"pulls": {
+"v0.8.8": {
+"arm64": 1
+}
+},
 "since": "2026-08-30"
 },
 {
@@ -1468,6 +1890,7 @@
 "date": "2026-09-02",
 "pulls": {
 "staging": {
+"amd64": 2,
 "arm64": 4
 },
 "v0.8.8": {
@@ -1488,7 +1911,6 @@
 "arm64": 1
 },
 "v0.8.8": {
-"amd64": 1,
 "arm64": 1
 }
 },
@@ -1518,6 +1940,7 @@
 "arm64": 1
 },
 "v0.8.8": {
+"amd64": 1,
 "arm64": 2
 }
 },
@@ -1531,12 +1954,11 @@
 "date": "2026-09-06",
 "pulls": {
 "staging": {
-"amd64": 2,
 "arm64": 4
 },
 "v0.8.8": {
 "amd64": 1,
-"arm64": 2
+"arm64": 4
 }
 },
 "since": "2026-09-05"
@@ -1627,12 +2049,8 @@
 "date": "2026-09-13",
 "pulls": {
 "staging": {
-"amd64": 1,
-"arm64": 2
-},
-"v0.8.8": {
-"amd64": 1,
-"arm64": 2
+"amd64": 3,
+"arm64": 4
 }
 },
 "since": "2026-09-12"
@@ -1645,7 +2063,6 @@
 "date": "2026-09-14",
 "pulls": {
 "staging": {
-"amd64": 1,
 "arm64": 4
 },
 "v0.8.8": {
@@ -1663,12 +2080,11 @@
 "date": "2026-09-15",
 "pulls": {
 "staging": {
-"amd64": 1,
-"arm64": 2
+"arm64": 3
 },
 "v0.8.8": {
-"amd64": 1,
-"arm64": 2
+"amd64": 2,
+"arm64": 1
 }
 },
 "since": "2026-09-14"
@@ -1729,14 +2145,13 @@
 },
 {
 "automated": {
-"amd64": 7,
-"arm64": 21
+"amd64": 8,
+"arm64": 23
 },
 "date": "2026-09-21",
 "pulls": {
 "staging": {
-"amd64": 9,
-"arm64": 8
+"amd64": 9
 },
 "v0.8.10": {
 "amd64": 1,
@@ -1744,20 +2159,20 @@
 },
 "v0.8.9": {
 "amd64": 2,
-"arm64": 1
+"arm64": 5
 }
 },
 "since": "2026-09-20"
 },
 {
 "automated": {
-"amd64": 6,
+"amd64": 7,
 "arm64": 16
 },
 "date": "2026-09-22",
 "pulls": {
 "staging": {
-"amd64": 6,
+"amd64": 5,
 "arm64": 7
 },
 "v0.8.10": {
@@ -1826,7 +2241,7 @@
 "pulls": {
 "staging": {
 "amd64": 2,
-"arm64": 2
+"arm64": 1
 },
 "v0.8.10": {
 "arm64": 1
@@ -1860,11 +2275,11 @@
 "date": "2026-09-28",
 "pulls": {
 "staging": {
-"arm64": 2
+"arm64": 1
 },
 "v0.8.10": {
 "amd64": 1,
-"arm64": 2
+"arm64": 3
 }
 },
 "since": "2026-09-27"
@@ -1929,10 +2344,10 @@
 "date": "2026-10-02",
 "pulls": {
 "staging": {
-"arm64": 3
+"arm64": 1
 },
 "v0.8.11": {
-"arm64": 3
+"arm64": 5
 }
 },
 "since": "2026-10-01"
@@ -2076,10 +2491,7 @@
 "date": "2026-10-14",
 "pulls": {
 "staging": {
-"arm64": 1
-},
-"v0.8.11": {
-"arm64": 2
+"arm64": 3
 }
 },
 "since": "2026-10-13"
@@ -2281,12 +2693,11 @@
 "date": "2026-11-03",
 "pulls": {
 "staging": {
-"amd64": 2,
-"arm64": 1
+"amd64": 1,
+"arm64": 2
 },
 "v0.8.11": {
-"amd64": 2,
-"arm64": 1
+"amd64": 2
 }
 },
 "since": "2026-11-02"
@@ -2294,25 +2705,25 @@
 {
 "automated": {
 "amd64": 7,
-"arm64": 15
+"arm64": 16
 },
 "date": "2026-11-04",
 "pulls": {
 "staging": {
-"amd64": 4,
-"arm64": 8
+"amd64": 3,
+"arm64": 6
 },
 "v0.8.12": {
-"amd64": 2,
-"arm64": 4
+"amd64": 3,
+"arm64": 6
 }
 },
 "since": "2026-11-03"
 },
 {
 "automated": {
-"amd64": 4,
-"arm64": 10
+"amd64": 5,
+"arm64": 11
 },
 "date": "2026-11-05",
 "pulls": {
@@ -2321,8 +2732,8 @@
 "arm64": 2
 },
 "v0.8.12": {
-"amd64": 2,
-"arm64": 2
+"amd64": 1,
+"arm64": 1
 }
 },
 "since": "2026-11-04"
@@ -2379,10 +2790,7 @@
 "date": "2026-11-10",
 "pulls": {
 "staging": {
-"arm64": 1
-},
-"v0.8.12": {
-"arm64": 1
+"arm64": 2
 }
 },
 "since": "2026-11-09"
@@ -2470,11 +2878,7 @@
 "pulls": {
 "staging": {
 "amd64": 1,
-"arm64": 1
-},
-"v0.8.12": {
-"amd64": 1,
-"arm64": 1
+"arm64": 2
 }
 },
 "since": "2026-11-17"
@@ -2487,12 +2891,8 @@
 "date": "2026-11-19",
 "pulls": {
 "staging": {
-"amd64": 1,
-"arm64": 1
-},
-"v0.8.12": {
-"amd64": 1,
-"arm64": 1
+"amd64": 2,
+"arm64": 2
 }
 },
 "since": "2026-11-18"
@@ -2541,11 +2941,10 @@
 "date": "2026-11-22",
 "pulls": {
 "staging": {
-"amd64": 2,
 "arm64": 1
 },
 "v0.8.13": {
-"amd64": 1,
+"amd64": 3,
 "arm64": 1
 }
 },
@@ -2640,9 +3039,6 @@
 },
 "date": "2026-11-30",
 "pulls": {
-"staging": {
-"amd64": 1
-},
 "v0.8.13": {
 "amd64": 1,
 "arm64": 1
@@ -2657,11 +3053,8 @@
 },
 "date": "2026-12-01",
 "pulls": {
-"staging": {
-"arm64": 1
-},
 "v0.8.13": {
-"arm64": 1
+"arm64": 2
 }
 },
 "since": "2026-11-30"
@@ -2758,9 +3151,6 @@
 },
 "date": "2026-12-11",
 "pulls": {
-"staging": {
-"amd64": 1
-},
 "v0.8.13": {
 "amd64": 1
 }
@@ -2774,19 +3164,16 @@
 },
 "date": "2026-12-12",
 "pulls": {
-"staging": {
-"arm64": 1
-},
 "v0.8.13": {
-"arm64": 1
+"arm64": 2
 }
 },
 "since": "2026-12-11"
 },
 {
 "automated": {
-"amd64": 8,
-"arm64": 16
+"amd64": 9,
+"arm64": 18
 },
 "date": "2026-12-13",
 "pulls": {
@@ -2798,9 +3185,9 @@
 }
 ],
 "lifetime": {
-"birdnet-pipy-backend": 33210,
-"birdnet-pipy-frontend": 16195,
-"birdnet-pipy-icecast": 15830
+"birdnet-pipy-backend": 33236,
+"birdnet-pipy-frontend": 16207,
+"birdnet-pipy-icecast": 15842
 },
 "releases": [
 {
@@ -2913,9 +3300,9 @@
 },
 {
 "arch": {
-"arm64": 22
+"arm64": 26
 },
-"automated": 7,
+"automated": 3,
 "batches": 2,
 "created": "2026-04-19T17:51:51",
 "current": false,
@@ -2926,7 +3313,7 @@
 "birdnet-pipy-backend": 31,
 "birdnet-pipy-icecast": 0
 },
-"pulls": 22,
+"pulls": 26,
 "release": "v0.6.6"
 },
 {
@@ -2949,9 +3336,9 @@
 },
 {
 "arch": {
-"arm64": 22
+"arm64": 23
 },
-"automated": 1,
+"automated": 0,
 "batches": 2,
 "created": "2026-05-08T22:02:22",
 "current": false,
@@ -2962,7 +3349,7 @@
 "birdnet-pipy-backend": 22,
 "birdnet-pipy-icecast": 45
 },
-"pulls": 22,
+"pulls": 23,
 "release": "v0.6.8"
 },
 {
@@ -2985,9 +3372,9 @@
 },
 {
 "arch": {
-"arm64": 22
+"arm64": 24
 },
-"automated": 3,
+"automated": 1,
 "batches": 2,
 "created": "2026-05-12T22:59:04",
 "current": false,
@@ -2998,7 +3385,7 @@
 "birdnet-pipy-backend": 32,
 "birdnet-pipy-icecast": 0
 },
-"pulls": 22,
+"pulls": 24,
 "release": "v0.6.10"
 },
 {
@@ -3039,9 +3426,9 @@
 },
 {
 "arch": {
-"arm64": 22
+"arm64": 25
 },
-"automated": 3,
+"automated": 0,
 "batches": 2,
 "created": "2026-05-23T04:37:43",
 "current": false,
@@ -3052,14 +3439,14 @@
 "birdnet-pipy-backend": 27,
 "birdnet-pipy-icecast": 0
 },
-"pulls": 22,
+"pulls": 25,
 "release": "v0.7.2"
 },
 {
 "arch": {
-"arm64": 19
+"arm64": 20
 },
-"automated": 1,
+"automated": 0,
 "batches": 2,
 "created": "2026-05-27T21:51:57",
 "current": false,
@@ -3070,14 +3457,14 @@
 "birdnet-pipy-backend": 25,
 "birdnet-pipy-icecast": 21
 },
-"pulls": 19,
+"pulls": 20,
 "release": "v0.7.3"
 },
 {
 "arch": {
-"arm64": 22
+"arm64": 25
 },
-"automated": 18,
+"automated": 15,
 "batches": 2,
 "created": "2026-06-01T00:20:19",
 "current": false,
@@ -3088,14 +3475,14 @@
 "birdnet-pipy-backend": 42,
 "birdnet-pipy-icecast": 271
 },
-"pulls": 22,
+"pulls": 25,
 "release": "v0.7.4"
 },
 {
 "arch": {
-"arm64": 21
+"arm64": 23
 },
-"automated": 123,
+"automated": 121,
 "batches": 2,
 "created": "2026-06-20T14:54:18",
 "current": false,
@@ -3106,14 +3493,14 @@
 "birdnet-pipy-backend": 394,
 "birdnet-pipy-icecast": 144
 },
-"pulls": 21,
+"pulls": 23,
 "release": "v0.7.5"
 },
 {
 "arch": {
-"arm64": 17
+"arm64": 18
 },
-"automated": 1,
+"automated": 0,
 "batches": 2,
 "created": "2026-06-27T14:49:20",
 "current": false,
@@ -3124,14 +3511,14 @@
 "birdnet-pipy-backend": 106,
 "birdnet-pipy-icecast": 329
 },
-"pulls": 17,
+"pulls": 18,
 "release": "v0.8.0"
 },
 {
 "arch": {
-"arm64": 22
+"arm64": 26
 },
-"automated": 31,
+"automated": 27,
 "batches": 2,
 "created": "2026-06-29T02:40:28",
 "current": false,
@@ -3142,14 +3529,14 @@
 "birdnet-pipy-backend": 121,
 "birdnet-pipy-icecast": 0
 },
-"pulls": 22,
+"pulls": 26,
 "release": "v0.8.1"
 },
 {
 "arch": {
-"arm64": 11
+"arm64": 13
 },
-"automated": 2,
+"automated": 0,
 "batches": 1,
 "created": "2026-07-03T13:16:46",
 "current": false,
@@ -3160,14 +3547,14 @@
 "birdnet-pipy-backend": 28,
 "birdnet-pipy-icecast": 0
 },
-"pulls": 11,
+"pulls": 13,
 "release": "v0.8.2"
 },
 {
 "arch": {
-"arm64": 30
+"arm64": 34
 },
-"automated": 28,
+"automated": 24,
 "batches": 3,
 "created": "2026-07-05T23:18:39",
 "current": false,
@@ -3178,14 +3565,14 @@
 "birdnet-pipy-backend": 120,
 "birdnet-pipy-icecast": 0
 },
-"pulls": 30,
+"pulls": 34,
 "release": "v0.8.3"
 },
 {
 "arch": {
-"arm64": 28
+"arm64": 32
 },
-"automated": 92,
+"automated": 88,
 "batches": 3,
 "created": "2026-07-12T14:38:56",
 "current": false,
@@ -3196,15 +3583,15 @@
 "birdnet-pipy-backend": 296,
 "birdnet-pipy-icecast": 215
 },
-"pulls": 28,
+"pulls": 32,
 "release": "v0.8.4"
 },
 {
 "arch": {
 "amd64": 2,
-"arm64": 14
+"arm64": 16
 },
-"automated": 17,
+"automated": 15,
 "batches": 2,
 "created": "2026-07-25T22:26:31",
 "current": false,
@@ -3215,15 +3602,15 @@
 "birdnet-pipy-backend": 65,
 "birdnet-pipy-icecast": 247
 },
-"pulls": 16,
+"pulls": 18,
 "release": "v0.8.5"
 },
 {
 "arch": {
-"amd64": 8,
-"arm64": 18
+"amd64": 15,
+"arm64": 20
 },
-"automated": 170,
+"automated": 161,
 "batches": 2,
 "created": "2026-08-08T20:11:44",
 "current": false,
@@ -3234,15 +3621,15 @@
 "birdnet-pipy-backend": 483,
 "birdnet-pipy-icecast": 0
 },
-"pulls": 26,
+"pulls": 35,
 "release": "v0.8.6"
 },
 {
 "arch": {
-"amd64": 5,
-"arm64": 11
+"amd64": 12,
+"arm64": 13
 },
-"automated": 103,
+"automated": 94,
 "batches": 1,
 "created": "2026-08-17T02:38:21",
 "current": false,
@@ -3253,15 +3640,15 @@
 "birdnet-pipy-backend": 220,
 "birdnet-pipy-icecast": 85
 },
-"pulls": 16,
+"pulls": 25,
 "release": "v0.8.7"
 },
 {
 "arch": {
-"amd64": 12,
-"arm64": 36
+"amd64": 15,
+"arm64": 38
 },
-"automated": 248,
+"automated": 243,
 "batches": 2,
 "created": "2026-08-21T04:22:12",
 "current": false,
@@ -3272,15 +3659,15 @@
 "birdnet-pipy-backend": 801,
 "birdnet-pipy-icecast": 287
 },
-"pulls": 48,
+"pulls": 53,
 "release": "v0.8.8"
 },
 {
 "arch": {
 "amd64": 3,
-"arm64": 2
+"arm64": 6
 },
-"automated": 4,
+"automated": 0,
 "batches": 1,
 "created": "2026-09-20T04:36:19",
 "current": false,
@@ -3291,15 +3678,15 @@
 "birdnet-pipy-backend": 0,
 "birdnet-pipy-icecast": 220
 },
-"pulls": 5,
+"pulls": 9,
 "release": "v0.8.9"
 },
 {
 "arch": {
-"amd64": 5,
-"arm64": 13
+"amd64": 6,
+"arm64": 15
 },
-"automated": 5,
+"automated": 2,
 "batches": 2,
 "created": "2026-09-20T23:46:07",
 "current": false,
@@ -3310,13 +3697,13 @@
 "birdnet-pipy-backend": 27,
 "birdnet-pipy-icecast": 0
 },
-"pulls": 18,
+"pulls": 21,
 "release": "v0.8.10"
 },
 {
 "arch": {
-"amd64": 5,
-"arm64": 26
+"amd64": 6,
+"arm64": 25
 },
 "automated": 664,
 "batches": 1,
@@ -3334,10 +3721,10 @@
 },
 {
 "arch": {
-"amd64": 7,
-"arm64": 19
+"amd64": 6,
+"arm64": 17
 },
-"automated": 261,
+"automated": 264,
 "batches": 1,
 "created": "2026-11-03T05:46:48",
 "current": false,
@@ -3348,15 +3735,15 @@
 "birdnet-pipy-backend": 815,
 "birdnet-pipy-icecast": 287
 },
-"pulls": 26,
+"pulls": 23,
 "release": "v0.8.12"
 },
 {
 "arch": {
-"amd64": 5,
-"arm64": 10
+"amd64": 9,
+"arm64": 12
 },
-"automated": 8,
+"automated": 2,
 "batches": 1,
 "created": "2026-11-20T02:51:11",
 "current": true,
@@ -3367,7 +3754,7 @@
 "birdnet-pipy-backend": 27,
 "birdnet-pipy-icecast": 23
 },
-"pulls": 15,
+"pulls": 21,
 "release": "v0.8.13"
 }
 ],
@@ -3485,55 +3872,55 @@
 "staging": [
 {
 "arch": {
-"arm64": 11
+"arm64": 8
 },
 "attest": 127,
-"automated": 237,
+"automated": 240,
 "branches": [
 "staging"
 ],
 "created": "2026-06-05T07:00:08",
 "index": 257,
-"pulls": 11
+"pulls": 8
 },
 {
 "arch": {
-"arm64": 11
+"arm64": 8
 },
 "attest": 9,
-"automated": 5,
+"automated": 8,
 "branches": [
 "staging"
 ],
 "created": "2026-06-27T05:53:38",
 "index": 16,
-"pulls": 11
+"pulls": 8
 },
 {
 "arch": {
-"arm64": 11
+"arm64": 8
 },
 "attest": 18,
-"automated": 21,
+"automated": 24,
 "branches": [
 "staging"
 ],
 "created": "2026-06-27T21:00:16",
 "index": 32,
-"pulls": 11
+"pulls": 8
 },
 {
 "arch": {
-"arm64": 11
+"arm64": 8
 },
 "attest": 30,
-"automated": 45,
+"automated": 48,
 "branches": [
 "staging"
 ],
 "created": "2026-06-30T05:23:13",
 "index": 56,
-"pulls": 11
+"pulls": 8
 },
 {
 "arch": {
@@ -3550,16 +3937,16 @@
 },
 {
 "arch": {
-"arm64": 11
+"arm64": 8
 },
 "attest": 41,
-"automated": 67,
+"automated": 70,
 "branches": [
 "staging"
 ],
 "created": "2026-07-03T01:23:40",
 "index": 111,
-"pulls": 11
+"pulls": 8
 },
 {
 "arch": {
@@ -3589,42 +3976,42 @@
 },
 {
 "arch": {
-"arm64": 11
+"arm64": 8
 },
 "attest": 29,
-"automated": 26,
+"automated": 29,
 "branches": [
 "staging"
 ],
 "created": "2026-07-08T00:06:06",
 "index": 95,
-"pulls": 11
+"pulls": 8
 },
 {
 "arch": {
-"arm64": 11
+"arm64": 8
 },
 "attest": 6,
-"automated": 0,
+"automated": 3,
 "branches": [
 "staging"
 ],
 "created": "2026-07-10T00:43:19",
 "index": 15,
-"pulls": 11
+"pulls": 8
 },
 {
 "arch": {
-"arm64": 11
+"arm64": 8
 },
 "attest": 25,
-"automated": 30,
+"automated": 33,
 "branches": [
 "staging"
 ],
 "created": "2026-07-10T04:27:31",
 "index": 103,
-"pulls": 11
+"pulls": 8
 },
 {
 "arch": {
@@ -3641,16 +4028,16 @@
 },
 {
 "arch": {
-"arm64": 11
+"arm64": 8
 },
 "attest": 62,
-"automated": 110,
+"automated": 113,
 "branches": [
 "staging"
 ],
 "created": "2026-07-17T22:23:48",
 "index": 413,
-"pulls": 11
+"pulls": 8
 },
 {
 "arch": {
@@ -3667,156 +4054,156 @@
 },
 {
 "arch": {
-"arm64": 11
+"arm64": 8
 },
 "attest": 25,
-"automated": 36,
+"automated": 39,
 "branches": [
 "staging"
 ],
 "created": "2026-07-25T21:13:38",
 "index": 204,
-"pulls": 11
+"pulls": 8
 },
 {
 "arch": {
-"arm64": 11
+"arm64": 8
 },
 "attest": 13,
-"automated": 13,
+"automated": 16,
 "branches": [
 "staging"
 ],
 "created": "2026-07-29T01:27:16",
 "index": 131,
-"pulls": 11
+"pulls": 8
 },
 {
 "arch": {
-"amd64": 5,
-"arm64": 11
+"amd64": 2,
+"arm64": 8
 },
 "attest": 56,
-"automated": 65,
+"automated": 71,
 "branches": [
 "staging"
 ],
 "created": "2026-07-31T05:10:16",
 "index": 296,
-"pulls": 16
+"pulls": 10
 },
 {
 "arch": {
-"amd64": 3,
+"amd64": 2,
 "arm64": 3
 },
 "attest": 5,
-"automated": 0,
+"automated": 1,
 "branches": [
 "staging"
 ],
 "created": "2026-08-05T01:38:20",
 "index": 12,
-"pulls": 6
+"pulls": 5
 },
 {
 "arch": {
-"amd64": 4,
+"amd64": 2,
 "arm64": 6
 },
 "attest": 11,
-"automated": 0,
+"automated": 2,
 "branches": [
 "staging"
 ],
 "created": "2026-08-05T03:29:45",
 "index": 19,
-"pulls": 10
+"pulls": 8
 },
 {
 "arch": {
-"amd64": 5,
-"arm64": 11
+"amd64": 2,
+"arm64": 8
 },
 "attest": 35,
-"automated": 34,
+"automated": 40,
 "branches": [
 "staging"
 ],
 "created": "2026-08-05T04:40:04",
 "index": 111,
-"pulls": 16
+"pulls": 10
 },
 {
 "arch": {
-"amd64": 5,
-"arm64": 11
+"amd64": 2,
+"arm64": 8
 },
 "attest": 45,
-"automated": 23,
+"automated": 29,
 "branches": [
 "staging"
 ],
 "created": "2026-08-07T02:17:09",
 "index": 89,
-"pulls": 16
+"pulls": 10
 },
 {
 "arch": {
-"amd64": 4,
-"arm64": 9
+"amd64": 2,
+"arm64": 8
 },
 "attest": 9,
-"automated": 0,
+"automated": 3,
 "branches": [
 "staging"
 ],
 "created": "2026-08-16T19:57:24",
 "index": 18,
-"pulls": 13
+"pulls": 10
 },
 {
 "arch": {
-"amd64": 4,
+"amd64": 2,
 "arm64": 6
 },
 "attest": 13,
-"automated": 0,
+"automated": 2,
 "branches": [
 "staging"
 ],
 "created": "2026-08-17T00:40:47",
 "index": 19,
-"pulls": 10
+"pulls": 8
 },
 {
 "arch": {
-"amd64": 5,
-"arm64": 16
+"amd64": 3,
+"arm64": 14
 },
 "attest": 158,
-"automated": 212,
+"automated": 216,
 "branches": [
 "main",
 "staging"
 ],
 "created": "2026-08-21T04:22:13",
 "index": 437,
-"pulls": 21
+"pulls": 17
 },
 {
 "arch": {
 "amd64": 2,
-"arm64": 7
+"arm64": 6
 },
 "attest": 30,
-"automated": 36,
+"automated": 37,
 "branches": [
 "staging"
 ],
 "created": "2026-09-01T17:05:20",
 "index": 67,
-"pulls": 9
+"pulls": 8
 },
 {
 "arch": {
@@ -3836,102 +4223,102 @@
 {
 "arch": {
 "amd64": 4,
-"arm64": 9
+"arm64": 11
 },
 "attest": 100,
-"automated": 130,
+"automated": 128,
 "branches": [
 "staging"
 ],
 "created": "2026-09-12T21:02:10",
 "index": 243,
-"pulls": 13
+"pulls": 15
 },
 {
 "arch": {
 "amd64": 2,
-"arm64": 2
+"arm64": 1
 },
 "attest": 7,
-"automated": 5,
+"automated": 6,
 "branches": [
 "staging"
 ],
 "created": "2026-09-19T21:41:06",
 "index": 16,
-"pulls": 4
+"pulls": 3
 },
 {
 "arch": {
 "amd64": 3,
-"arm64": 3
+"arm64": 1
 },
 "attest": 5,
-"automated": 0,
+"automated": 2,
 "branches": [
 "staging"
 ],
 "created": "2026-09-20T03:34:37",
 "index": 9,
-"pulls": 6
+"pulls": 4
 },
 {
 "arch": {
 "amd64": 3,
-"arm64": 3
+"arm64": 1
 },
 "attest": 18,
-"automated": 20,
+"automated": 22,
 "branches": [
 "main",
 "staging"
 ],
 "created": "2026-09-20T04:30:46",
 "index": 38,
-"pulls": 6
+"pulls": 4
 },
 {
 "arch": {
 "amd64": 3,
-"arm64": 3
+"arm64": 1
 },
 "attest": 7,
-"automated": 3,
+"automated": 5,
 "branches": [
 "staging"
 ],
 "created": "2026-09-20T20:00:54",
 "index": 13,
-"pulls": 6
+"pulls": 4
 },
 {
 "arch": {
-"amd64": 6,
-"arm64": 10
+"amd64": 5,
+"arm64": 8
 },
 "attest": 87,
-"automated": 112,
+"automated": 115,
 "branches": [
 "main",
 "staging"
 ],
 "created": "2026-09-20T23:46:02",
 "index": 213,
-"pulls": 16
+"pulls": 13
 },
 {
 "arch": {
-"amd64": 4,
-"arm64": 7
+"amd64": 3,
+"arm64": 6
 },
 "attest": 50,
-"automated": 62,
+"automated": 64,
 "branches": [
 "staging"
 ],
 "created": "2026-09-25T23:51:18",
 "index": 153,
-"pulls": 11
+"pulls": 9
 },
 {
 "arch": {
@@ -3950,36 +4337,36 @@
 {
 "arch": {
 "amd64": 2,
-"arm64": 8
+"arm64": 9
 },
 "attest": 14,
-"automated": 6,
+"automated": 5,
 "branches": [
 "main",
 "staging"
 ],
 "created": "2026-10-01T01:59:49",
 "index": 20,
-"pulls": 10
+"pulls": 11
 },
 {
 "arch": {
-"amd64": 4,
+"amd64": 2,
 "arm64": 5
 },
 "attest": 8,
-"automated": 3,
+"automated": 5,
 "branches": [
 "staging"
 ],
 "created": "2026-11-02T13:41:30",
 "index": 18,
-"pulls": 9
+"pulls": 7
 },
 {
 "arch": {
-"amd64": 3,
-"arm64": 9
+"amd64": 2,
+"arm64": 10
 },
 "attest": 23,
 "automated": 18,
@@ -3993,32 +4380,32 @@
 },
 {
 "arch": {
-"amd64": 3,
-"arm64": 5
+"amd64": 4,
+"arm64": 7
 },
 "attest": 22,
-"automated": 23,
+"automated": 20,
 "branches": [
 "staging"
 ],
 "created": "2026-11-18T02:43:53",
 "index": 50,
-"pulls": 8
+"pulls": 11
 },
 {
 "arch": {
-"amd64": 6,
-"arm64": 22
+"amd64": 3,
+"arm64": 19
 },
-"attest": 283,
-"automated": 400,
+"attest": 285,
+"automated": 409,
 "branches": [
 "main",
 "staging"
 ],
 "created": "2026-11-20T02:51:04",
-"index": 870,
-"pulls": 28
+"index": 877,
+"pulls": 22
 }
 ],
 "tags": {
@@ -4038,10 +4425,10 @@
 },
 "staging": {
 "arch": {
-"amd64": 430,
-"arm64": 881
+"amd64": 433,
+"arm64": 887
 },
-"index": 1409
+"index": 1420
 }
 },
 "birdnet-pipy-frontend": {
@@ -4060,10 +4447,10 @@
 },
 "staging": {
 "arch": {
-"amd64": 138,
-"arm64": 290
+"amd64": 139,
+"arm64": 292
 },
-"index": 866
+"index": 873
 }
 },
 "birdnet-pipy-icecast": {
@@ -4082,10 +4469,10 @@
 },
 "staging": {
 "arch": {
-"amd64": 146,
-"arm64": 307
+"amd64": 147,
+"arm64": 309
 },
-"index": 866
+"index": 873
 }
 }
 }
@@ -7051,8 +7438,8 @@
 "0.8.13": {
 "aarch64": 68,
 "age_days": 22,
-"amd64": 182,
-"total": 250
+"amd64": 184,
+"total": 252
 },
 "0.8.2": {
 "aarch64": 21,
@@ -8428,24 +8815,24 @@
 }
 },
 {
-"auto_update": 14,
+"auto_update": 15,
 "date": "2026-12-13",
 "total": 46,
 "versions": {
 "0.8.11": 2,
-"0.8.12": 3,
-"0.8.13": 41
+"0.8.12": 2,
+"0.8.13": 42
 }
 }
 ],
 "latest": {
-"auto_update": 14,
+"auto_update": 15,
 "date": "2026-12-13",
 "total": 46,
 "versions": {
 "0.8.11": 2,
-"0.8.12": 3,
-"0.8.13": 41
+"0.8.12": 2,
+"0.8.13": 42
 }
 },
 "reference": {
