@@ -1,6 +1,7 @@
 """Turn raw snapshots into the dashboard model (pure functions + one assembler)."""
 import datetime as dt
 import re
+from statistics import median
 from collections import Counter, defaultdict
 
 from . import store
@@ -211,7 +212,8 @@ def level_off(values, amount):
     return {}
 
 
-def station_pulls(batches, f_snaps, f_plat, b_snaps=(), b_plat=None, since=DEDUP_SINCE, services=BACKEND_SERVICES):
+def station_pulls(batches, f_snaps, f_plat, b_snaps=(), b_plat=None, since=DEDUP_SINCE, services=BACKEND_SERVICES,
+                  backend_batches=()):
     """Split every frontend batch's platform pulls into station updates and
     automated pulls, snapshot by snapshot.
 
@@ -226,6 +228,7 @@ def station_pulls(batches, f_snaps, f_plat, b_snaps=(), b_plat=None, since=DEDUP
     """
     b_plat = b_plat or {}
     b_by_date = dict(b_snaps)
+    channels = {d: b.get("channel", "unknown") for b in [*batches, *backend_batches] for d in b["platforms"]}
     owner = {d: b["id"] for b in batches for d in b["platforms"]}
     raw, auto = defaultdict(Counter), defaultdict(Counter)
     out, prev_f, prev_b = [], None, None
@@ -237,7 +240,7 @@ def station_pulls(batches, f_snaps, f_plat, b_snaps=(), b_plat=None, since=DEDUP
             first = {d: n for d, n in fc.items() if d in f_plat}
         else:
             f_delta = {d: max(0, n - prev_f[1].get(d, 0)) for d, n in fc.items() if d in f_plat}
-            b_delta = {d: max(0, n - prev_b[1].get(d, 0)) for d, n in (bc or {}).items() if d in b_plat}
+            b_delta = {d: max(0, n - (prev_b[1].get(d, 0) if prev_b else 0)) for d, n in (bc or {}).items() if d in b_plat}
             first = f_delta
         # Backend and frontend deltas must cover the same period to be compared.
         comparable = bc is not None and (prev_f is None or (prev_b is not None and prev_b[0] == prev_f[0]))
@@ -248,14 +251,15 @@ def station_pulls(batches, f_snaps, f_plat, b_snaps=(), b_plat=None, since=DEDUP
         if comparable:
             F, B, split = Counter(), Counter(), defaultdict(Counter)
             for d, n in f_delta.items():
-                F[f_plat[d][0]] += n
+                key = (channels.get(d, "unknown"), f_plat[d][0])
+                F[key] += n
                 if d in owner:
-                    split[f_plat[d][0]][owner[d]] += n
+                    split[key][owner[d]] += n
             for d, n in b_delta.items():
-                B[b_plat[d][0]] += n
-            for arch, a in automated_share(F, B, services).items():
-                for bid, x in level_off(split[arch], a).items():
-                    day_auto[bid][arch] += x
+                B[channels.get(d, "unknown"), b_plat[d][0]] += n
+            for key, a in automated_share(F, B, services).items():
+                for bid, x in level_off(split[key], a).items():
+                    day_auto[bid][key[1]] += x
         for bid, c in day_raw.items():
             raw[bid].update(c)
         for bid, c in day_auto.items():
@@ -297,15 +301,24 @@ def cohort_model(builds, own_stations=OWN_STATIONS, today=None, active_days=ACTI
         ended[b["key"]] = builds[i + 1]["created"] if i + 1 < len(builds) else f"{today or '9999-12-31'}T23:59:59"
     cutoff = (parse_iso(today + "T00:00:00") - dt.timedelta(days=active_days)).isoformat() if today else ""
     pulled = sum(max(0.0, b["pulls"] - own_stations) for b in builds if ended[b["key"]] >= cutoff)
-    on_build, dormant = {}, 0.0
+    current, dormant = {}, 0.0
     for k, v in pool.items():
         if ended[k] >= cutoff:
-            if round(v) > 0:
-                on_build[k] = round(v)
+            current[k] = v
         else:
             dormant += v
+    # Round once across releases so many small cohorts cannot disappear.
+    on_build = apportion(current)
     active = sum(on_build.values())
     return {"on_build": on_build, "active": active, "not_updating": round(dormant), "pulled": max(active, round(pulled))}
+
+
+def apportion(current):
+    """Round proportional counts while preserving the rounded total."""
+    active = round(sum(current.values()))
+    extra = active - sum(int(v) for v in current.values())
+    recipients = set(sorted(current, key=lambda k: current[k] % 1, reverse=True)[:extra])
+    return {k: int(v) + (k in recipients) for k, v in current.items() if v >= 1 or k in recipients}
 
 
 def channel_builds(batches, pulls, channel, upto):
@@ -320,19 +333,60 @@ def self_hosted_model(batches, pulls, today, own_stations=OWN_STATIONS, min_shar
     on_release maps main builds to their release tag; staging is one bucket.
     `high` assumes only `min_share` of active stations took the biggest wave,
     capped by the pulls actually seen."""
-    main = cohort_model(channel_builds(batches, pulls, "main", today), own_stations, today)
-    staging = cohort_model(channel_builds(batches, pulls, "staging", today), 0, today)
     release = {b["id"]: b["release"] for b in batches}
-    on_release = Counter()
-    for k, n in main["on_build"].items():
-        on_release[release[k]] += n
-    if staging["active"]:
-        on_release["staging"] += staging["active"]
-    active = main["active"] + staging["active"]
-    return {"on_release": dict(on_release), "active": active,
-            "high": max(active, min(round(active / min_share), main["pulled"] + staging["pulled"])),
-            "not_updating": main["not_updating"] + staging["not_updating"],
-            "channels": {"main": main["active"], "staging": staging["active"]}}
+    on_release, channels = Counter(), {}
+    low = high = dormant = 0
+    for channel in ("main", "staging"):
+        own = own_stations if channel == "main" else 0
+        builds = channel_builds(batches, pulls, channel, today)
+        pooled = cohort_model(builds, own, today)
+        # Pro-rate the maintainer deduction because the host architecture is unknown.
+        by_arch = defaultdict(list)
+        arches = {a for b in builds for a in pulls.get(b["key"], {})}
+        for build in builds:
+            total = build["pulls"]
+            fraction = max(0, total - own) / total if total else 0
+            split = apportion({a: pulls.get(build["key"], {}).get(a, 0) * fraction for a in sorted(arches)})
+            for arch in sorted(arches):
+                by_arch[arch].append({**build, "pulls": split.get(arch, 0)})
+        channels[channel] = 0
+        for series in by_arch.values():
+            model = cohort_model(series, 0, today)
+            channels[channel] += model["active"]
+            dormant += model["not_updating"]
+            for k, n in model["on_build"].items():
+                on_release[release[k] if channel == "main" else channel] += n
+        active = channels[channel]
+        low += min(pooled["active"], active)
+        high += max(active, min(round(active / min_share), pooled["pulled"]))
+    return {"on_release": dict(on_release), "active": sum(channels.values()), "low": low,
+            "high": high, "not_updating": dormant, "channels": channels}
+
+
+def adoption_backtest(history):
+    """Predict opt-in totals from the leading version 14 days after first observation.
+    Use only earlier mature versions for each prediction. Skip left-censored releases.
+    """
+    first = {}
+    initial = None
+    trials, shares = [], []
+    for row in history:
+        versions = row["versions"]
+        if not versions or not row["total"]:
+            continue
+        version = max(versions, key=version_key)
+        date = dt.date.fromisoformat(row["date"])
+        initial = initial or version
+        start = first.setdefault(version, date)
+        if version == initial or (date - start).days != 14:
+            continue
+        count = versions[version]
+        if shares:
+            trials.append({"version": version, "date": row["date"], "raw": count,
+                           "predicted": round(count / median(shares)), "actual": row["total"]})
+        if count:
+            shares.append(count / row["total"])
+    return {"trials": trials, "share": median(shares) if shares else None}
 
 
 # ---- HA -------------------------------------------------------------------
@@ -396,7 +450,7 @@ def _on_or_before(dates, d):
 
 
 def _sub(a, b):
-    return {k: a.get(k, 0) - b.get(k, 0) for k in a}
+    return {k: max(0, a[k] - round(b.get(k, 0))) for k in a}
 
 
 def build_dashboard(today, now_iso):
@@ -454,7 +508,8 @@ def build_dashboard(today, now_iso):
         def snaps(info):
             return [(d, _counts_from_snapshot(store.load_snapshot(info["sdir"], d))) for d in info["dates"]]
         series = station_pulls(station["batches"], snaps(station), _platforms(station["registry"]),
-                               snaps(backend) if backend else (), _platforms(backend["registry"]) if backend else None)
+                               snaps(backend) if backend else (), _platforms(backend["registry"]) if backend else None,
+                               backend_batches=backend["batches"] if backend else ())
         final = series[-1]
         stats = {b["id"]: batch_stats(b, station["counts"], final["automated"].get(b["id"])) for b in station["batches"]}
         ghcr["snapshots"] = station["dates"]
@@ -487,6 +542,15 @@ def build_dashboard(today, now_iso):
         ghcr["automated"] = {"pulls": round(sum(auto_total.values())), "arch": {a: round(n) for a, n in sorted(auto_total.items())},
                              "share": round(sum(auto_total.values()) / raw_total, 2) if raw_total else None, "since": DEDUP_SINCE}
 
+    # Cross-check image counts only for matching live tags. Digests can span
+    # several builds, so a discrepancy alone does not justify removing pulls.
+    ghcr["checks"] = {}
+    for channel in ("main", "staging"):
+        counts = {image: sum(tags[channel]["arch"].values()) for image, tags in ghcr["tags"].items()
+                  if channel in tags and "arch" in tags[channel]}
+        if STATION_IMAGE in counts and "birdnet-pipy-icecast" in counts:
+            ghcr["checks"][channel] = {"frontend": counts[STATION_IMAGE], "icecast": counts["birdnet-pipy-icecast"]}
+
     # HA section
     ha_dir = store.snapshot_dir("ha")
     ha_dates = store.list_snapshots(ha_dir)
@@ -516,25 +580,26 @@ def build_dashboard(today, now_iso):
 
     # Estimates: latest + one point per GHCR snapshot, each from the data available that day
     ha_est = ha_estimate(ha_entries.get(ha_dates[-1]) if ha_dates else None, alex_versions)
-    empty = {"on_release": {}, "active": 0, "high": 0, "not_updating": 0, "channels": {"main": 0, "staging": 0}}
+    empty = {"on_release": {}, "low": 0, "active": 0, "high": 0, "not_updating": 0, "channels": {"main": 0, "staging": 0}}
     self_est, estimate_history = empty, []
     if station:
         for snap in series:
             d = snap["date"]
             pulls = {bid: _sub(c, snap["automated"].get(bid, {})) for bid, c in snap["raw"].items()}
             model = self_hosted_model(station["batches"], pulls, today if d == series[-1]["date"] else d)
-            ha_d = ha_on(d)["estimated"]
+            ha_d = ha_on(d)
             estimate_history.append({"date": d, "self_hosted": model["active"], "not_updating": model["not_updating"],
-                                     "ha": ha_d, "total": model["active"] + ha_d, "on_release": model["on_release"]})
+                                     "ha": ha_d["estimated"], "total": model["active"] + ha_d["estimated"],
+                                     "low": model["low"] + ha_d["low"], "high": model["high"] + ha_d["high"], "on_release": model["on_release"]})
             self_est = model
     estimate = {
-        "self_hosted": {**self_est, "method": "cohort model per build and channel on station-image platform pulls, automated pulls removed",
+        "self_hosted": {**self_est, "method": "cohort model per architecture, build and channel on station-image platform pulls, automated pulls removed",
                         "own_stations_excluded": OWN_STATIONS, "active_window_days": ACTIVE_WINDOW_DAYS,
                         "min_update_share": MIN_UPDATE_SHARE},
         "ha": {**ha_est, "method": "pulls of the most-pulled of the two newest add-on versions out at least 7 days (at least the HA analytics opt-in total)"},
-        "total": {"mid": self_est["active"] + ha_est["estimated"], "low": self_est["active"] + ha_est["low"],
+        "total": {"mid": self_est["active"] + ha_est["estimated"], "low": self_est["low"] + ha_est["low"],
                   "high": self_est["high"] + ha_est["high"]},
-        "history": estimate_history,
+        "history": estimate_history, "adoption": adoption_backtest(ha_history),
     }
     return {"generated": now_iso, "today": today,
             "config": {"station_image": STATION_IMAGE, "own_stations": OWN_STATIONS, "active_window_days": ACTIVE_WINDOW_DAYS,

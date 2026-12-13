@@ -26,12 +26,17 @@
   <section id="overview" class="stack">
     <p class="intro">No telemetry exists — everything here is inferred from public signals: GHCR pull counts, Home Assistant's opt-in analytics, Alex's add-on images and GitHub traffic. Updated daily; estimates carry their assumptions with them. <span id="meta"></span></p>
     <div id="headline" class="tiles" aria-label="Headline estimates"></div>
+    <div class="card">
+      <div class="card-head"><h2>Installation scenarios</h2></div>
+      <div id="t-scenarios" class="table-wrap"></div>
+      <p class="note">These scenarios show how assumptions about skipped updates change the count. They are not statistical confidence limits. Local builds are invisible, and reinstalls or channel switches can count twice. <a href="#method">See assumptions</a>.</p>
+    </div>
   </section>
 
   <section id="versions" class="stack">
     <div class="card">
       <div class="card-head"><h2>Estimated version distribution</h2></div>
-      <p class="note">Home Assistant is exact for installs that opted into HA analytics. Self-hosted is a cohort model per update channel: each build's station pulls are updaters drawn from stations on older builds; the excess is new stations. Release-channel stations are shown by release, Latest-channel (<code>staging</code>) stations as one bar. <a href="#method">How this is computed</a>.</p>
+      <p class="note">Home Assistant is exact for installs that opted into HA analytics. Self-hosted is a cohort model per architecture and update channel: each build's station pulls are updaters drawn from stations on older builds; the excess is new stations. Release-channel stations are shown by release, Latest-channel (<code>staging</code>) stations as one bar. <a href="#method">How this is computed</a>.</p>
       <div class="grid">
         <figure><h3>Self-hosted stations by release<span class="muted">estimate</span></h3><div class="plot"><canvas id="c-self-dist"></canvas></div></figure>
         <figure><h3>Home Assistant installs by add-on version<span class="muted">opt-in analytics</span></h3><div class="plot"><canvas id="c-ha-dist"></canvas></div></figure>
@@ -50,6 +55,7 @@
 
   <section id="ghcr" class="card">
     <div class="card-head"><h2>Self-hosted: GHCR image pulls</h2><div class="seg" id="image-seg"></div></div>
+    <p class="note" id="checks"></p>
     <p class="note">One <code>docker pull</code> increments the tag's index manifest and the platform manifest. Platform-manifest pulls of the <code>frontend</code> image count station updates: <code>install.sh</code> pulls each image once. <code>docker compose pull</code> pulls the backend once per service using it, so the backend's daily surplus over the frontend identifies automated or manual compose pulls; they are filtered out of station pulls and shown in grey. <span id="auto-note"></span> Releases marked * were built together with <code>staging</code> before tag evidence, so their pulls may include staging-channel stations.</p>
     <div class="grid wide">
       <div class="stack">
@@ -67,6 +73,9 @@
 
   <section id="ha" class="card">
     <div class="card-head"><h2>Home Assistant add-on</h2></div>
+    <h3>How well did earlier releases predict adoption?</h3>
+    <p class="note">14 days after a version first appears as the newest reporting version, divide its reporting count by the median day-14 adoption share of earlier versions. We skip the initial snapshot version and releases replaced before day 14. This checks predictions against opt-in totals only and does not change the headline estimate.</p>
+    <div id="t-adoption" class="table-wrap"></div>
     <p class="note">Two independent signals: HA analytics counts installs that opted in (a minority), while pulls of Alex's per-arch add-on images count roughly one per install per add-on version, since the supervisor prompts updates within days.</p>
     <div class="grid">
       <figure><h3>Pulls per add-on version<span class="muted">ghcr.io/alexbelgium</span></h3><div class="plot"><canvas id="c-alex-versions"></canvas></div></figure>
@@ -92,10 +101,10 @@
     <div class="card-head"><h2>Method and caveats</h2></div>
     <dl class="method">
       <dt>Self-hosted station pulls</dt><dd>GitHub has no API for container download counts, so the collector scrapes each image's package "versions" page daily and resolves every digest through the registry (index / per-platform index / platform manifest / attestation). Digests sharing platform manifests are one build. A build is <em>main</em> if its index carried the <code>main</code> tag in a daily snapshot, otherwise it takes the branch of the nearest successful CI run; its release is the newest tag committed before it was built. Images carry no labels, so before tag evidence starts (2026-08-25), builds whose main and staging runs started within two minutes of each other can't be told apart and count as main (<em>mixed</em>, marked *).</dd>
-      <dt>Automated pulls</dt><dd>Since <span id="m-dedup"></span>, a station update via <code>install.sh</code> pulls each image once, so backend and frontend platform pulls move 1:1. <code>docker compose pull</code> — by hand, from a script or a per-container updater — pulls the backend once per service using it, <span id="m-services"></span>:1. Each day, per architecture, (backend − frontend) ÷ <span id="m-services1"></span> frontend pulls count as automated; they come off the builds pulled most that day, because a compose pull follows one tag. Pulls before the first snapshot are split the same way once. Automated pulls are not station updates and are left out of every estimate<span id="m-auto"></span>.</dd>
-      <dt>Self-hosted estimate</dt><dd>One cohort model per update channel (Release = <code>main</code>, Latest = <code>staging</code>), stepping build by build, since untagged pushes to main are offered as updates too. Each build's station pulls (minus <span id="m-own"></span> maintainer station on main) drain proportionally from the pool of stations on older builds; the excess is new stations. The pool equals the largest single wave of pulls, so the estimate is a floor: stations that skipped that build are missed. The high end assumes only <span id="m-share"></span> of active stations take any given build, capped by the pulls actually seen. Stations whose build was replaced more than <span id="m-window"></span> days ago count as "not updating". Stations that build locally (32-bit ARM, a UID other than 1000, an update before CI finished) never pull and are invisible.</dd>
+      <dt>Automated pulls</dt><dd>Since <span id="m-dedup"></span>, a station update via <code>install.sh</code> pulls each image once, so backend and frontend platform pulls move 1:1. <code>docker compose pull</code> — by hand, from a script or a per-container updater — pulls the backend once per service using it, <span id="m-services"></span>:1. Each day, within each channel and architecture, (backend − frontend) ÷ <span id="m-services1"></span> frontend pulls count as automated; they come off the builds pulled most that day, because a compose pull follows one tag. Pulls before the first snapshot are split the same way once. We exclude these suspected automated pulls<span id="m-auto"></span>.</dd>
+      <dt>Self-hosted estimate</dt><dd>One cohort model per architecture and update channel (Release = <code>main</code>, Latest = <code>staging</code>), stepping build by build, since untagged pushes to main are offered as updates too. Each build's station pulls (minus <span id="m-own"></span> maintainer station on main, split proportionally across architectures) drain proportionally from the pool of stations on older builds; the excess is new stations. The conservative scenario takes the smaller of the pooled and architecture-specific estimates in each channel. The optimistic scenario assumes only <span id="m-share"></span> of active stations take any given build, capped by the pulls actually seen. Stations whose build was replaced more than <span id="m-window"></span> days ago count as "not updating". Stations that build locally (32-bit ARM, a UID other than 1000, an update before CI finished) never pull and are invisible.</dd>
       <dt>Home Assistant estimate</dt><dd>Each install pulls an add-on version once when it updates. Of the two newest versions out at least 7 days, the more-pulled one is the estimate and the other the low end, neither below HA analytics' opt-in count. The high end scales the estimate by the share of opt-in installs on one of those versions or newer, since the rest never pulled them. Opt-in rate is reporting ÷ estimate.</dd>
-      <dt>Total</dt><dd>Self-hosted + Home Assistant; the range adds the low ends and the high ends.</dd>
+      <dt>Total</dt><dd>Each scenario adds the corresponding self-hosted and Home Assistant estimates.</dd>
       <dt>Daily series</dt><dd>Per-build daily pulls, HA history and the estimate history accumulate from the first snapshot (2026-08-25); each point uses only the data available that day. Earlier points come from cumulative counts only.</dd>
       <dt>Source</dt><dd><a href="https://github.com/Suncuss/Suncuss-repo-stats">Suncuss/Suncuss-repo-stats</a> — collector, raw snapshots under <code>data/</code>, and this page. <a href="data/dashboard.json">dashboard.json</a></dd>
     </dl>

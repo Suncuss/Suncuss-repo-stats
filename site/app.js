@@ -38,15 +38,15 @@
   if (ghcr.automated?.pulls) {
     const a = ghcr.automated, pct = Math.round(a.share * 100);
     el('m-auto').textContent = ` (${fmt(a.pulls)} frontend pulls since ${a.since}, ${pct}% of all)`;
-    el('auto-note').textContent = `Since ${a.since}, ${fmt(a.pulls)} frontend pulls (${pct}%) were automated.`;
+    el('auto-note').textContent = `Since ${a.since}, ${fmt(a.pulls)} frontend pulls (${pct}%) were classified as automated.`;
   }
   el('footer').innerHTML = `Generated ${data.generated.replace('T', ' ').slice(0, 16)} UTC · <a href="data/dashboard.json">dashboard.json</a>`;
 
   // ---- headline tiles ---------------------------------------------------------
   const latestRel = ghcr.releases[ghcr.releases.length - 1];
   const tiles = [
-    ['Estimated active installs', fmt(est.total.mid), `range ${fmt(est.total.low)}–${fmt(est.total.high)}`],
-    ['Self-hosted stations', fmt(est.self_hosted.active), `range ${fmt(est.self_hosted.active)}–${fmt(est.self_hosted.high)} · ${fmt(est.self_hosted.channels?.staging)} on Latest · ${fmt(est.self_hosted.not_updating)} not updating`],
+    ['Central estimate', fmt(est.total.mid), `range ${fmt(est.total.low)}–${fmt(est.total.high)}`],
+    ['Self-hosted stations', fmt(est.self_hosted.active), `range ${fmt(est.self_hosted.low ?? est.self_hosted.active)}–${fmt(est.self_hosted.high)} · ${fmt(est.self_hosted.channels?.staging)} on Latest · ${fmt(est.self_hosted.not_updating)} not updating`],
     ['Home Assistant installs', fmt(est.ha.estimated), `range ${fmt(est.ha.low)}–${fmt(est.ha.high)} · ${fmt(est.ha.reporting)} reporting · opt-in ${est.ha.opt_in_rate != null ? Math.round(est.ha.opt_in_rate * 100) + '%' : '–'}`],
     ['Latest release', latestRel ? latestRel.release : '–', latestRel ? `${fmt(latestRel.pulls)} station pulls in ${latestRel.days_live} days` : ''],
     ['GitHub', `${fmt(gh.repo.stars)} stars`, `${fmt(gh.repo.forks)} forks · ${fmt(gh.issues.unique_authors)} issue authors${gh.discussions ? ` · ${fmt(gh.discussions.unique_authors)} discussion authors` : ''}`],
@@ -93,6 +93,16 @@
       ? `<table><thead><tr>${head.map((h, i) => `<th class="${i >= numFrom ? 'num' : ''}">${h}</th>`).join('')}</tr></thead><tbody>${rows.map((r) => `<tr>${r.map((v, i) => `<td class="${i >= numFrom ? 'num' : ''}">${typeof v === 'number' ? fmt(v) : v}</td>`).join('')}</tr>`).join('')}</tbody></table>`
       : '<div class="empty">No data.</div>';
   };
+  table('t-scenarios', ['Scenario', 'Self-hosted', 'Home Assistant', 'Total'], [
+    ['Conservative', est.self_hosted.low ?? est.self_hosted.active, est.ha.low, est.total.low],
+    ['Central', est.self_hosted.active, est.ha.estimated, est.total.mid],
+    ['Optimistic', est.self_hosted.high, est.ha.high, est.total.high],
+  ]);
+  table('t-adoption', ['Version', 'Day 14', 'On version', 'Predicted reporters', 'Actual reporters'],
+    (est.adoption?.trials || []).map((t) => [t.version, t.date, t.raw, t.predicted, t.actual]), 2);
+  const checks = Object.entries(ghcr.checks || {}).map(([channel, counts]) =>
+    `${channel} had ${fmt(counts.frontend)} frontend and ${fmt(counts.icecast)} Icecast pulls`);
+  if (checks.length) el('checks').textContent = `Raw pull cross-check · ${checks.join(' · ')}. Images can span different builds, so these differences are for comparison only.`;
   // Period tabs (Observation Summary pattern): options -> days back; null = everything.
   function tabs(id, options, initial, onChange) {
     const host = el(id);

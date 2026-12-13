@@ -82,10 +82,10 @@ def test_self_hosted_model_sums_channels_and_maps_releases():
                {"id": "m3", "created": "2026-10-02T00:00:00", "channel": "main", "release": "v0.8.11"}]
     pulls = {"m1": {"arm64": 21}, "m2": {"arm64": 9, "amd64": 2}, "s1": {"arm64": 12}, "u1": {"arm64": 50}, "m3": {"arm64": 9}}
     m = estimate.self_hosted_model(batches, pulls, "2026-10-01", own_stations=1, min_share=0.5)
-    # main: 20 on m1, then 10 drained to m2; staging 12; unknown and future builds ignored
-    assert m["on_release"] == {"v0.8.8": 10, "v0.8.10": 10, "staging": 12}
-    assert m["active"] == 32 and m["channels"] == {"main": 20, "staging": 12}
-    assert m["high"] == 42  # 64 at half the stations per wave, capped by the 42 pulls seen
+    # main: 20 on m1, then 8 ARM updates and 2 new x86 stations; staging 12; unknown and future builds ignored
+    assert m["on_release"] == {"v0.8.8": 12, "v0.8.10": 10, "staging": 12}
+    assert m["low"] == 32 and m["active"] == 34 and m["channels"] == {"main": 22, "staging": 12}
+    assert m["high"] == 42  # 68 at half the stations per wave, capped by the 42 pulls seen
 
 
 def test_same_day_releases_use_commit_time_and_version_order():
@@ -199,3 +199,32 @@ def test_batch_with_two_manifests_for_one_arch():
     batches = estimate.build_batches(reg)
     assert len(batches) == 1 and batches[0]["platforms"] == {"a1": "arm64", "b1": "amd64", "b2": "amd64"}
     assert estimate.batch_counts(batches[0], {"a1": 68, "b1": 10, "b2": 21})["arch"] == {"amd64": 31, "arm64": 68}
+
+
+def test_automation_stays_with_its_channel_and_architecture():
+    date = "2026-12-13"
+    batches = [{"id": c, "channel": c, "platforms": {c: "arm64", c + "x": "amd64"}}
+               for c in ("main", "staging")]
+    platforms = {d: (a, date) for b in batches for d, a in b["platforms"].items()}
+    back = [{"channel": b["channel"], "platforms": {"b" + d: a for d, a in b["platforms"].items()}}
+            for b in batches]
+    f = {"main": 12, "staging": 5, "stagingx": 4}
+    b = {"bmain": 12, "bstaging": 20, "bstagingx": 4}
+    result = estimate.station_pulls(batches, [(date, f)], platforms, [(date, b)],
+                                    {"b" + d: v for d, v in platforms.items()}, backend_batches=back)
+    assert result[0]["automated"] == {"staging": {"arm64": 5}}
+
+
+def test_adoption_prediction_uses_only_prior_mature_versions():
+    rows = [{"date": date, "versions": {version: count}, "total": 10}
+            for date, version, count in [("2026-09-01", "1", 8), ("2026-09-15", "1", 9),
+                                         ("2026-10-01", "2", 2), ("2026-10-15", "2", 8),
+                                         ("2026-11-01", "3", 1), ("2026-11-15", "3", 4)]]
+    assert estimate.adoption_backtest(rows)["trials"] == [
+        {"version": "3", "date": "2026-11-15", "raw": 4, "predicted": 5, "actual": 10}]
+
+
+def test_rounding_preserves_small_cohorts():
+    builds = [{"key": i, "created": "2026-09-01", "pulls": 4 if i == 0 else 1} for i in range(10)]
+    result = estimate.cohort_model(builds, 0)
+    assert sum(result["on_build"].values()) == result["active"] == 4
