@@ -30,6 +30,11 @@
 "created": "2026-06-05T07:00:08",
 "kind": "manifest"
 },
+"022a17c081ea4347827ac4e8cc7136e953b0303d3d443e3f2add735759d62739": {
+"arch": "amd64",
+"created": "2026-12-19T06:41:08",
+"kind": "manifest"
+},
 "035178c6138a2959a17569815e732008481933863287aef58b69eedc588a02f7": {
 "kind": "attest"
 },
@@ -569,6 +574,27 @@
 ],
 "kind": "pidx"
 },
+"1bbf59a10c1149d53363f5f20ca01ed83141c1258c84f7df82d486241aca4ac0": {
+"children": [
+{
+"arch": "amd64",
+"digest": "sha256:a4042b79c8c7b66c272f5a5fb37ed3a2544ded977b3f5028513f8a0c0561a23e"
+},
+{
+"arch": "attest",
+"digest": "sha256:745c5536b9df855073255b69f501e9425d5972b944567c7ee5cbfeefe5081124"
+},
+{
+"arch": "arm64",
+"digest": "sha256:af41531a968542b1377936fb0c6b69919eb2f49b52306f807db5aac6c3db39c4"
+},
+{
+"arch": "attest",
+"digest": "sha256:22e339470c6972fe10f0597b9c5c95dc7798e2a2ce51a36e09a9ceb3e9b91681"
+}
+],
+"kind": "index"
+},
 "1bdea36f84f6bdfdbcc9d8f6fd246c9de218d2d899c6a56947c42a8acce6d629": {
 "children": [
 {
@@ -688,6 +714,22 @@
 }
 ],
 "kind": "index"
+},
+"22ced8b2d669034dc858bf2f8e5b2e559a5de8a44567da9f48bd99b0dc2b9dd9": {
+"children": [
+{
+"arch": "amd64",
+"digest": "sha256:a4042b79c8c7b66c272f5a5fb37ed3a2544ded977b3f5028513f8a0c0561a23e"
+},
+{
+"arch": "attest",
+"digest": "sha256:745c5536b9df855073255b69f501e9425d5972b944567c7ee5cbfeefe5081124"
+}
+],
+"kind": "pidx"
+},
+"22e339470c6972fe10f0597b9c5c95dc7798e2a2ce51a36e09a9ceb3e9b91681": {
+"kind": "attest"
 },
 "238979b703b823734bb5744e5ce2364311a50982153757869d0208f4d473e619": {
 "children": [
@@ -823,6 +865,11 @@
 "created": "2026-08-21T04:22:26",
 "kind": "manifest"
 },
+"2a5dd56cf22495d9d67355416a5d12aae8711e18004c8a8412dfe554f016d8e0": {
+"arch": "amd64",
+"created": "2026-12-19T04:24:54",
+"kind": "manifest"
+},
 "2a8bb3f8db2ca72ecb26561cd2aed267edf42571adab7ad873b7ac7a99e83b95": {
 "children": [
 {
@@ -897,6 +944,9 @@
 "arch": "arm64",
 "created": "2026-04-19T17:51:57",
 "kind": "manifest"
+},
+"2cdfba79ed9969a635b773453e7c81a821b2f2fb652a5284e80610975e4e0167": {
+"kind": "attest"
 },
 "2d42be7fa687736d77772fd470c19d8d2ba2754c2f5693be5e86e0c38fe37baf": {
 "arch": "arm64",
@@ -1054,6 +1104,27 @@
 ],
 "kind": "pidx"
 },
+"35f359f1c7b6667f2a037713efe82b055fd2528361daa03e096b7802e2e6a996": {
+"children": [
+{
+"arch": "amd64",
+"digest": "sha256:2a5dd56cf22495d9d67355416a5d12aae8711e18004c8a8412dfe554f016d8e0"
+},
+{
+"arch": "attest",
+"digest": "sha256:2cdfba79ed9969a635b773453e7c81a821b2f2fb652a5284e80610975e4e0167"
+},
+{
+"arch": "arm64",
+"digest": "sha256:70f22841eb0dab5494a8b3a3244c8a1375ea0ca55b0a992c6e6410c2c6f8af23"
+},
+{
+"arch": "attest",
+"digest": "sha256:d1598a422cbd693e7f85c492bfe3c0fa4fd9cfcb45f0d974cd8d0ceb12422159"
+}
+],
+"kind": "index"
+},
 "360159c15dbc66b0b26177ce17804ed8b1acd37bbc487998bffd115fb82d8491": {
 "children": [
 {
@@ -1066,6 +1137,9 @@
 }
 ],
 "kind": "pidx"
+},
+"3640998aa56c452b377b6938289b2dcc6c9b1eb516922681d3482b957bdddc9a": {
+"kind": "attest"
 },
 "36a47527af3a7f89ebb16c798371526fe22d912a76347ba1983012057803828c": {
 "children": [
@@ -1117,6 +1191,11 @@
 "387d0852b29fe67b8be39edac476edd73cfa9aaddc27761953c1ff6933a92c82": {
 "arch": "arm64",
 "created": "2026-05-12T22:49:00",
+"kind": "manifest"
+},
+"390de84c8044563e70abeb1f8189864bf4a5de907c4dfbe870a73bbbbddd9298": {
+"arch": "arm64",
+"created": "2026-12-19T06:41:13",
 "kind": "manifest"
 },
 "39464c864dec34db4ca4c4b396383c53a556f51ca3436e6b6f0b3ce3f1b44eb1": {
@@ -1834,6 +1913,19 @@
 "5ede04c4e3a2cc742bbbadd6ec37ce529552a217eca2ec85577a00d7d2e7bdf5": {
 "kind": "attest"
 },
+"5ef6d30188939dc595eb4208f100aa5d9dbd9cde991be2bc4c55cce7d17b6ad1": {
+"children": [
+{
+"arch": "amd64",
+"digest": "sha256:2a5dd56cf22495d9d67355416a5d12aae8711e18004c8a8412dfe554f016d8e0"
+},
+{
+"arch": "attest",
+"digest": "sha256:2cdfba79ed9969a635b773453e7c81a821b2f2fb652a5284e80610975e4e0167"
+}
+],
+"kind": "pidx"
+},
 "5f52874b60187abd3a9b48d510318d195d7efa6fdfb2bdadfb2ccf9621fd2b4a": {
 "children": [
 {
@@ -2110,6 +2202,11 @@
 "7050d8aa6c8ce39ab81e33bcd74d008bd44c849d364f23e6e0afcc1c85b796da": {
 "kind": "attest"
 },
+"70f22841eb0dab5494a8b3a3244c8a1375ea0ca55b0a992c6e6410c2c6f8af23": {
+"arch": "arm64",
+"created": "2026-12-19T04:24:58",
+"kind": "manifest"
+},
 "72427f5e4da4a825a1231ca8e28589bf185105d3b5948c1299bfadd602dce619": {
 "kind": "attest"
 },
@@ -2122,6 +2219,9 @@
 "kind": "manifest"
 },
 "734a7e5c24b4ac6967807748ba3d1e7aece1a02c67cb22a008dc2aca3c1b04d6": {
+"kind": "attest"
+},
+"745c5536b9df855073255b69f501e9425d5972b944567c7ee5cbfeefe5081124": {
 "kind": "attest"
 },
 "7484a3d38b10ec57076d40e6f555d8aff3eeb07c1dec5b3e7f2dda8ef536f80e": {
@@ -2523,6 +2623,27 @@
 "8d45e5799108efed078ccf5d955a85a59a25a515a9fbc536e429935c0fc7c9f8": {
 "kind": "attest"
 },
+"8d541ff78a8b10f9a6e69004ef4f6f7397a3fe41c0d772d50441baf6aceaf0c3": {
+"children": [
+{
+"arch": "amd64",
+"digest": "sha256:022a17c081ea4347827ac4e8cc7136e953b0303d3d443e3f2add735759d62739"
+},
+{
+"arch": "attest",
+"digest": "sha256:c31075390c13117eceeec04319563658dd549caef65a3c2049243d7208a9bfd5"
+},
+{
+"arch": "arm64",
+"digest": "sha256:390de84c8044563e70abeb1f8189864bf4a5de907c4dfbe870a73bbbbddd9298"
+},
+{
+"arch": "attest",
+"digest": "sha256:3640998aa56c452b377b6938289b2dcc6c9b1eb516922681d3482b957bdddc9a"
+}
+],
+"kind": "index"
+},
 "8d8923f3eae93be62560188fa54e11ce254493a8c78b79e46a84e2759b64b72e": {
 "kind": "attest"
 },
@@ -2640,6 +2761,19 @@
 },
 "928c5deebc624611814a9040fefaedc58a3c5f94cb8e26bd95d5e996ead1c17e": {
 "kind": "attest"
+},
+"92c87219f97b96067f16522f8b7c63560f8fed138891be16522b226abddd8a84": {
+"children": [
+{
+"arch": "amd64",
+"digest": "sha256:022a17c081ea4347827ac4e8cc7136e953b0303d3d443e3f2add735759d62739"
+},
+{
+"arch": "attest",
+"digest": "sha256:c31075390c13117eceeec04319563658dd549caef65a3c2049243d7208a9bfd5"
+}
+],
+"kind": "pidx"
 },
 "92e7454689bb34f47890f2849e55ca9e103cbabe4a8c2ca95a5b30dca0d2f3f7": {
 "arch": "amd64",
@@ -2908,6 +3042,19 @@
 "9c120975dc7ce715b321c0b0aaa40e8f88ae64d501d33f547ca5a9476d024bbd": {
 "kind": "attest"
 },
+"9c3e751fe1199f6dfc99c0ffaf525583a44878893622d051d59949d86718b441": {
+"children": [
+{
+"arch": "arm64",
+"digest": "sha256:70f22841eb0dab5494a8b3a3244c8a1375ea0ca55b0a992c6e6410c2c6f8af23"
+},
+{
+"arch": "attest",
+"digest": "sha256:d1598a422cbd693e7f85c492bfe3c0fa4fd9cfcb45f0d974cd8d0ceb12422159"
+}
+],
+"kind": "pidx"
+},
 "9c78a30c714d2b43ac59a33fc43672231292291fc4b3c6746af608e556a571fa": {
 "children": [
 {
@@ -2985,6 +3132,19 @@
 {
 "arch": "attest",
 "digest": "sha256:6a937e28fb218f7e10f4c78ab3ea0f89ac226cc7e9ea58c8eefd265acdb2ef31"
+}
+],
+"kind": "pidx"
+},
+"9f843809b079c8414c8d753a7b7e2b098eb32f4a562f42dac350da82f20f1469": {
+"children": [
+{
+"arch": "arm64",
+"digest": "sha256:390de84c8044563e70abeb1f8189864bf4a5de907c4dfbe870a73bbbbddd9298"
+},
+{
+"arch": "attest",
+"digest": "sha256:3640998aa56c452b377b6938289b2dcc6c9b1eb516922681d3482b957bdddc9a"
 }
 ],
 "kind": "pidx"
@@ -3067,6 +3227,11 @@
 },
 "a3fba3e8b20635a6db9d04d5567e1c9b8533257510936707acb62b6b982e714c": {
 "kind": "attest"
+},
+"a4042b79c8c7b66c272f5a5fb37ed3a2544ded977b3f5028513f8a0c0561a23e": {
+"arch": "amd64",
+"created": "2026-12-19T03:57:55",
+"kind": "manifest"
 },
 "a4d012574d7295ad203ef2fef15e721fa161b77cec3a25229559f5155d2aef8c": {
 "arch": "amd64",
@@ -3262,6 +3427,11 @@
 },
 "af227bb5c7a3b640e68c72c09afd43f8dd1052714c794f6844ef80a5410987cb": {
 "kind": "attest"
+},
+"af41531a968542b1377936fb0c6b69919eb2f49b52306f807db5aac6c3db39c4": {
+"arch": "arm64",
+"created": "2026-12-19T03:57:54",
+"kind": "manifest"
 },
 "b0364bedb9a6fc04a2b5f5cdb681a657b405644aadd2cd357fcf7d1325943795": {
 "children": [
@@ -3462,6 +3632,19 @@
 "bafe5b375bfec828564c2e6d2b86c0630c968fe57c12e8981b99ce99ec216be8": {
 "kind": "attest"
 },
+"bb1d1bee5f726233ecb035111ef1a24f5af7e173597fd2243f1d3ba66473783b": {
+"children": [
+{
+"arch": "arm64",
+"digest": "sha256:af41531a968542b1377936fb0c6b69919eb2f49b52306f807db5aac6c3db39c4"
+},
+{
+"arch": "attest",
+"digest": "sha256:22e339470c6972fe10f0597b9c5c95dc7798e2a2ce51a36e09a9ceb3e9b91681"
+}
+],
+"kind": "pidx"
+},
 "bb2589cbdc412c36f377dc701eea11b546d7b7d009486e1540c25cededbc6d4f": {
 "children": [
 {
@@ -3614,6 +3797,9 @@
 "arch": "amd64",
 "created": "2026-08-17T00:40:48",
 "kind": "manifest"
+},
+"c31075390c13117eceeec04319563658dd549caef65a3c2049243d7208a9bfd5": {
+"kind": "attest"
 },
 "c33001deb420b85a45b074ac2ad5b0da09249b2b694fba5fde22b6d2d08a87a1": {
 "arch": "amd64",
@@ -4009,6 +4195,9 @@
 }
 ],
 "kind": "index"
+},
+"d1598a422cbd693e7f85c492bfe3c0fa4fd9cfcb45f0d974cd8d0ceb12422159": {
+"kind": "attest"
 },
 "d2bf717535d8b2551c1c190dc52f889c878e7071da8b8b13d473b00b1f28b3c7": {
 "children": [
