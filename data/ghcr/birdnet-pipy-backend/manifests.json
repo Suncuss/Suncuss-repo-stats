@@ -439,6 +439,9 @@
 "created": "2026-07-03T13:17:01",
 "kind": "manifest"
 },
+"139dd5eb0f1c636585ff41786c7c92a08af6d1386529a74a3dfb3f8f8e204f7f": {
+"kind": "attest"
+},
 "13bc6f66b3d4508d2e5c6aad4128f63f5a4aa638236c5dc18c5ef61b923bdf30": {
 "children": [
 {
@@ -462,6 +465,9 @@
 "kind": "attest"
 },
 "1612519186c49fea3a50cdaef3c3beba79ac635b401d603a4a6e9cc4094df4bf": {
+"kind": "attest"
+},
+"1634e0ec4474c8e95080479407c8b1ed19cea83c324603360aac5142b110d5a5": {
 "kind": "attest"
 },
 "16bf06f03595451e588b33a2b90bd0b0d6ae75b629ce1a1d57cb4494d18d329a": {
@@ -899,6 +905,11 @@
 }
 ],
 "kind": "pidx"
+},
+"2df07b715b8743346292721feaa280951875af9943aa5af29435da20597021a5": {
+"arch": "amd64",
+"created": "2026-12-22T20:17:52",
+"kind": "manifest"
 },
 "2e2031b3e691c14c836d846284c6b5484f9d8ff62118bd37827645736c64f5d9": {
 "arch": "amd64",
@@ -2575,6 +2586,11 @@
 ],
 "kind": "pidx"
 },
+"749a01943b7d258cbe924f21d5c0be2292f0c4b9fc9581dc38c78be8bb1426f8": {
+"arch": "arm64",
+"created": "2026-12-22T20:18:00",
+"kind": "manifest"
+},
 "74b3106dce8d92f0f3724ffb3af6e77ef8018bd630a0495083bb613276c88708": {
 "kind": "attest"
 },
@@ -3572,6 +3588,19 @@
 "created": "2026-08-20T03:59:09",
 "kind": "manifest"
 },
+"aaab7204fd7ddcc2c25d046898a5a4db3331eef8d7301a7e59740a24c63fc05c": {
+"children": [
+{
+"arch": "arm64",
+"digest": "sha256:749a01943b7d258cbe924f21d5c0be2292f0c4b9fc9581dc38c78be8bb1426f8"
+},
+{
+"arch": "attest",
+"digest": "sha256:139dd5eb0f1c636585ff41786c7c92a08af6d1386529a74a3dfb3f8f8e204f7f"
+}
+],
+"kind": "pidx"
+},
 "ab461e42769c111af9895d252bd2eb0e46523003611d6bde6b2b308679925ea7": {
 "children": [
 {
@@ -3743,6 +3772,19 @@
 {
 "arch": "attest",
 "digest": "sha256:55a73e71d24836917fc1ec2517197cbc69a9ab88560ffb881d4c000eb56c9aac"
+}
+],
+"kind": "pidx"
+},
+"b5e0abf8c5c626faacb4af9cca30ae2a5650109cd1e0b6b44c24b9dee90b4bda": {
+"children": [
+{
+"arch": "amd64",
+"digest": "sha256:2df07b715b8743346292721feaa280951875af9943aa5af29435da20597021a5"
+},
+{
+"arch": "attest",
+"digest": "sha256:1634e0ec4474c8e95080479407c8b1ed19cea83c324603360aac5142b110d5a5"
 }
 ],
 "kind": "pidx"
@@ -5112,6 +5154,27 @@
 "arch": "arm64",
 "created": "2026-07-11T12:50:46",
 "kind": "manifest"
+},
+"f7efe1fb1d519d305a6e9bce27ada1d9755377eae1d156dd422095f97c5b2d7a": {
+"children": [
+{
+"arch": "arm64",
+"digest": "sha256:749a01943b7d258cbe924f21d5c0be2292f0c4b9fc9581dc38c78be8bb1426f8"
+},
+{
+"arch": "attest",
+"digest": "sha256:139dd5eb0f1c636585ff41786c7c92a08af6d1386529a74a3dfb3f8f8e204f7f"
+},
+{
+"arch": "amd64",
+"digest": "sha256:2df07b715b8743346292721feaa280951875af9943aa5af29435da20597021a5"
+},
+{
+"arch": "attest",
+"digest": "sha256:1634e0ec4474c8e95080479407c8b1ed19cea83c324603360aac5142b110d5a5"
+}
+],
+"kind": "index"
 },
 "f80fd8d2707336c8a1f2c643d64b476befa1b8b8187929a67a9e5007ba3dfba5": {
 "kind": "attest"

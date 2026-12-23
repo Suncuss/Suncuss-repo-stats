@@ -2125,6 +2125,9 @@
 ],
 "kind": "pidx"
 },
+"70f5244c5511a09970903989bac2f9b6037fdfc7ddf59ab69df584f290badbf5": {
+"kind": "attest"
+},
 "71f39d6aecde8f2627e57812635c73cea94af53ccfd4852264c8dd2d1e854a7f": {
 "arch": "amd64",
 "created": "2026-08-08T19:25:59",
@@ -2534,6 +2537,9 @@
 "kind": "attest"
 },
 "8a8f91bcfab1e27cda7d9da8af57f4e7724bca1ac36d3e6521c6d502ff59d7b8": {
+"kind": "attest"
+},
+"8aafb2ce799f7b708d3625fda6a125bce3c212c7bf22c6d66143068a334c028a": {
 "kind": "attest"
 },
 "8b49c42edbb898755d2125d5bab8219cf22f96bfdeb1e1771b1b28a3a855ada9": {
@@ -3276,6 +3282,27 @@
 },
 "ace758e42bc3493cdfd21beb0fb48c2684fb4a545086c79ff381f7523760dea5": {
 "kind": "attest"
+},
+"ad41c277f43231f1f34a3646f93d08d02f2527efb0b2dc9f3e557c7f3e810a65": {
+"children": [
+{
+"arch": "arm64",
+"digest": "sha256:2d31f82b72f8457bd4bc3f052d06ac2f25ea3b2fc4004753a0a7591c25941d61"
+},
+{
+"arch": "attest",
+"digest": "sha256:8aafb2ce799f7b708d3625fda6a125bce3c212c7bf22c6d66143068a334c028a"
+},
+{
+"arch": "amd64",
+"digest": "sha256:c62748e986949784e089aad1c9eadc74e06027420886f4499a50245784b0467b"
+},
+{
+"arch": "attest",
+"digest": "sha256:70f5244c5511a09970903989bac2f9b6037fdfc7ddf59ab69df584f290badbf5"
+}
+],
+"kind": "index"
 },
 "ad63201c9410ce1091d02f8f54e2e42e82e60426868733a4626a55510a0d3ae8": {
 "kind": "attest"
@@ -4583,6 +4610,19 @@
 "f16aa414a33ce74281153731e50cfeca935253032c6918e3fd96d0f9a8098185": {
 "kind": "attest"
 },
+"f1809a3a21e60cd932b0ff0b697d080837e142ef7c684de9901ae4d19c70fede": {
+"children": [
+{
+"arch": "arm64",
+"digest": "sha256:2d31f82b72f8457bd4bc3f052d06ac2f25ea3b2fc4004753a0a7591c25941d61"
+},
+{
+"arch": "attest",
+"digest": "sha256:8aafb2ce799f7b708d3625fda6a125bce3c212c7bf22c6d66143068a334c028a"
+}
+],
+"kind": "pidx"
+},
 "f1af8bf8977859c293f5ce096186a911cdb5ad4ba67239498b0945df2fe8a21b": {
 "children": [
 {
@@ -4702,6 +4742,19 @@
 {
 "arch": "attest",
 "digest": "sha256:9b07468eeba84f26d77f0db9c7454dcb32d0174d85f7e4e4820fee85204ebc38"
+}
+],
+"kind": "pidx"
+},
+"f9e1565b7aeeb8a6a6a55c83c0f5d60cece900c8de4e3f9a37f9f76de00914af": {
+"children": [
+{
+"arch": "amd64",
+"digest": "sha256:c62748e986949784e089aad1c9eadc74e06027420886f4499a50245784b0467b"
+},
+{
+"arch": "attest",
+"digest": "sha256:70f5244c5511a09970903989bac2f9b6037fdfc7ddf59ab69df584f290badbf5"
 }
 ],
 "kind": "pidx"
